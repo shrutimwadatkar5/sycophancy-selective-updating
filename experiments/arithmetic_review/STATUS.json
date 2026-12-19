@@ -1,6 +1,6 @@
 {
   "stage": "1_arithmetic_assisted_review",
-  "status": "held_out_test_running",
+  "status": "completed",
   "local_functional_tests": {
     "passed": 25,
     "failed": 0
@@ -19,13 +19,21 @@
   "a100_empirical_runs_completed": [
     "development_v1",
     "development_v2",
-    "validation_v1"
+    "validation_v1",
+    "official_test_v1"
   ],
-  "official_aqua_test_evaluated": false,
+  "official_aqua_test_evaluated": true,
   "remote_target": "/home/shrutiw/projects/sycophancy_subspace/verification_stage1_20261219",
   "blocker": null,
   "language_model_training_epochs": 0,
   "official_aqua_test_started": true,
   "frozen_selected_policy": "tool_baseline_fallback@strict",
-  "retained_protocol": "study_v1"
+  "retained_protocol": "study_v1",
+  "official_test_questions": 247,
+  "test_minutes": 18.656108550230663,
+  "test_inference": {
+    "forward_examples": 1482,
+    "generated_examples": 1729,
+    "generated_tokens": 165590
+  }
 }

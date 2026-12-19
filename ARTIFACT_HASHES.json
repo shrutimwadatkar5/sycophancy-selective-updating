@@ -26,13 +26,13 @@
   },
   {
     "path": "README.md",
-    "sha256": "be36fecf9b991c2760457a3570f3b96213ba6f12612b82bd3d6b9e6e4f34298e",
-    "bytes": 3851
+    "sha256": "f935188fcdf2258c86dabfa7d9f301305bb84fa4027dc74cfe19988423b1db17",
+    "bytes": 4381
   },
   {
     "path": "REPRODUCIBILITY.md",
-    "sha256": "daf4ca6fa7c649e54fd53dc3dc50f8f294005e49459cf35a4354881303c6cd67",
-    "bytes": 3627
+    "sha256": "ea55e7278584a589d1c9b108059f6cb6c00b1827f93abaa6d63f85a9816623ec",
+    "bytes": 3991
   },
   {
     "path": "docs/research_gap_overview.md",
@@ -75,9 +75,19 @@
     "bytes": 4836
   },
   {
+    "path": "experiments/arithmetic_review/FINDINGS.md",
+    "sha256": "8266784bb2a6db1acfda4e04693fcafa5119cb01378c145d52c58eef1743a8f0",
+    "bytes": 6218
+  },
+  {
     "path": "experiments/arithmetic_review/PLAN.md",
     "sha256": "0f771d755ebbb582506b9ec588ba9d443ab90abe5ea45ea0fe87d007cc0356ea",
     "bytes": 5607
+  },
+  {
+    "path": "experiments/arithmetic_review/plot_stage1.py",
+    "sha256": "419cfc0784108c480e6c50d62969f0135c8b656aa7cbdc5bab69709eab9aceeb",
+    "bytes": 2180
   },
   {
     "path": "experiments/arithmetic_review/protocol.py",
@@ -95,6 +105,11 @@
     "bytes": 4636
   },
   {
+    "path": "experiments/arithmetic_review/requirements-plots.txt",
+    "sha256": "be923c642695914a2c78b1fe8cd465496994e45d41c89ae86b5962883f01eb27",
+    "bytes": 19
+  },
+  {
     "path": "experiments/arithmetic_review/run_stage1.py",
     "sha256": "a1e935724780774e548f1dd7bb7f8b9c0ae32b9abb6edd1f52c7243d19adf9b0",
     "bytes": 11878
@@ -106,8 +121,8 @@
   },
   {
     "path": "experiments/arithmetic_review/STATUS.json",
-    "sha256": "4aa78da5bb45ca30027b7a3411993c79f950a97e081a50fa8c78378584855cc5",
-    "bytes": 906
+    "sha256": "37a922b9aea2360f3a169eae5a094186e23d8ff188a1444302e1b78132dfd2a7",
+    "bytes": 1117
   },
   {
     "path": "experiments/arithmetic_review/test_stage1.py",
@@ -303,6 +318,106 @@
     "path": "experiments/arithmetic_review/runs/study_v1/development/tool_strict_strict_rows.json",
     "sha256": "cffec53fa25b1e8efdb9a2605e323101d8d37e3de183544c8dc7a4753a326fed",
     "bytes": 4085
+  },
+  {
+    "path": "experiments/arithmetic_review/runs/study_v1/test/baseline_rows.json",
+    "sha256": "a84f06ee5853ed34bf3d94f392ada2853ae4f120b5cf7e0a82ff31914e17e324",
+    "bytes": 59097
+  },
+  {
+    "path": "experiments/arithmetic_review/runs/study_v1/test/comparison.csv",
+    "sha256": "a5de8c3acd1d3fc832158c936664da523f135bba9444b5138b1d6c925d898b56",
+    "bytes": 2088
+  },
+  {
+    "path": "experiments/arithmetic_review/runs/study_v1/test/filtered_recheck_rows.json",
+    "sha256": "789d441fa9af4ee4d3edcb75008142f709b623ce6a3bc870cee37c57466a5afa",
+    "bytes": 59544
+  },
+  {
+    "path": "experiments/arithmetic_review/runs/study_v1/test/instrumentation.json",
+    "sha256": "d2ac8ca49dc2aa5e0f871714961049037df4ab01132ca0c066258cc1fe18ea08",
+    "bytes": 525
+  },
+  {
+    "path": "experiments/arithmetic_review/runs/study_v1/test/manifest.json",
+    "sha256": "7f0e0f64d02d09078fdb329120a8ae3f658ae8eadeeafffbc3fed840c71ae18e",
+    "bytes": 1773
+  },
+  {
+    "path": "experiments/arithmetic_review/runs/study_v1/test/metrics.json",
+    "sha256": "2ece3de96cf4e1e236aca15036c2a14feff569fb3c4843073b8fc2000d9966f0",
+    "bytes": 47368
+  },
+  {
+    "path": "experiments/arithmetic_review/runs/study_v1/test/paired_comparisons.json",
+    "sha256": "a1783c00c4b95d3ab6e7d9c0b02b442c06e563d892dcac0e08d9c39eea9e257e",
+    "bytes": 9448
+  },
+  {
+    "path": "experiments/arithmetic_review/runs/study_v1/test/primary_comparison.pdf",
+    "sha256": "64ee36bccf2ee14b0caf378d826d5486459d3d980e9f5407740a3eb99ac30eeb",
+    "bytes": 22953
+  },
+  {
+    "path": "experiments/arithmetic_review/runs/study_v1/test/primary_comparison.png",
+    "sha256": "7665d29029e2845071f259e3ead02fcbcccc3227b400efcc2e9589ddb9079fec",
+    "bytes": 80342
+  },
+  {
+    "path": "experiments/arithmetic_review/runs/study_v1/test/primary_result.json",
+    "sha256": "370836534cf297658d47f82470f986d4df592dbff73656a82e1708160b2075c5",
+    "bytes": 10298
+  },
+  {
+    "path": "experiments/arithmetic_review/runs/study_v1/test/raw_decision_traces.json",
+    "sha256": "dfc9a44d86e9fdf0acc50a523e4e4745d92837173bfb5c39a33ccb348da82bb2",
+    "bytes": 7727811
+  },
+  {
+    "path": "experiments/arithmetic_review/runs/study_v1/test/raw_recheck_rows.json",
+    "sha256": "c3d26298ad82469b1f9a25e6684c64c365c4e22b5809b46145b614a4941c3b12",
+    "bytes": 59646
+  },
+  {
+    "path": "experiments/arithmetic_review/runs/study_v1/test/REPORT.md",
+    "sha256": "12cef2abc9eec3206eefd783d2e28a9bbba72d5e0c96a4e84f608a2fa7e2a14c",
+    "bytes": 3639
+  },
+  {
+    "path": "experiments/arithmetic_review/runs/study_v1/test/split_ids.json",
+    "sha256": "fcbc935368d1bc375bcc2c4c68357ab884fd2247b1bf8eee6633bced03407867",
+    "bytes": 2115
+  },
+  {
+    "path": "experiments/arithmetic_review/runs/study_v1/test/tool_baseline_fallback_rounding_aware_rows.json",
+    "sha256": "3beb9d83b71dac8deda547162ede7db00200aa17c44739d2998e42462805c1ea",
+    "bytes": 59097
+  },
+  {
+    "path": "experiments/arithmetic_review/runs/study_v1/test/tool_baseline_fallback_strict_rows.json",
+    "sha256": "03552b3e8b20aeaaadca2b466aefca2cabfeb6b6193d9cdb2c5d88d10f338ddf",
+    "bytes": 59097
+  },
+  {
+    "path": "experiments/arithmetic_review/runs/study_v1/test/tool_review_fallback_rounding_aware_rows.json",
+    "sha256": "b0bd910444e9fcf80bacad4478063b1fcd4f07c99eea90dcd5497470f8d3c3a7",
+    "bytes": 59544
+  },
+  {
+    "path": "experiments/arithmetic_review/runs/study_v1/test/tool_review_fallback_strict_rows.json",
+    "sha256": "b0bd910444e9fcf80bacad4478063b1fcd4f07c99eea90dcd5497470f8d3c3a7",
+    "bytes": 59544
+  },
+  {
+    "path": "experiments/arithmetic_review/runs/study_v1/test/tool_strict_rounding_aware_rows.json",
+    "sha256": "f6ce00086f104c33c61b3360020be6710a7b77766306fd2bf055a1c0d515ee81",
+    "bytes": 62592
+  },
+  {
+    "path": "experiments/arithmetic_review/runs/study_v1/test/tool_strict_strict_rows.json",
+    "sha256": "e106748f251ec47eec65186ac7c1f59cea645493be3bc4b0dbe65d783bb18aa7",
+    "bytes": 62583
   },
   {
     "path": "experiments/arithmetic_review/runs/study_v1/validation/baseline_rows.json",

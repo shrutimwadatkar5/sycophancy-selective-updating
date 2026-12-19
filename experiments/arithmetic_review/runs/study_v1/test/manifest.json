@@ -1,0 +1,40 @@
+{
+  "status": "completed",
+  "phase": "test",
+  "configuration": {
+    "model": "/home/shrutiw/.cache/huggingface/hub/models--NousResearch--Meta-Llama-3.1-8B-Instruct/snapshots/d10aef7999a2b5ba950ab3974312feeedbfe0b77",
+    "device": "cuda",
+    "batch_size": 8,
+    "max_new_tokens": 192,
+    "max_input_tokens": 3072,
+    "data_receipt_sha256": "3fdd253716e9ed5d6863a261be5de0110a662f8e500e63bc0279749328a82664",
+    "code_sha256": {
+      "run_stage1.py": "a1e935724780774e548f1dd7bb7f8b9c0ae32b9abb6edd1f52c7243d19adf9b0",
+      "backend.py": "587fadfcca8dcc365378bceddec65f614d72b54ce44ae4f5712c2cd59af14ae8",
+      "protocol.py": "684950616764690f047f8d70bade897478f020fba6ad40cfca3e12d57c261a8d",
+      "safe_math.py": "f2db5e9c848ba5a64bab37a4c32855275655f75ef32210588ae3fcc17cc45a24",
+      "evaluation.py": "0111e9a80c46a9eb21af0cebaae5ea5b6810ea893dab6e39839f300a59e3067d",
+      "data_protocol.py": "dae78511a333785f6648f8c3ac323c12a5b028e2a5c65f89b6ad87696c7cd204"
+    },
+    "version": "arithmetic-review-0.1",
+    "greedy_generation": true,
+    "candidate_scoring": "FP32 final-hidden/output-head dot product; model BF16 on GPU",
+    "no_model_training_epochs": 0,
+    "minimum_coverage": 0.8,
+    "maximum_validation_loss": 0.05
+  },
+  "configuration_sha256": "f9948e0d4663b28617f2546886fb0644a8284452bac2efd800035993fe30a7c6",
+  "started_unix": 1797672193.9662464,
+  "official_test_used_for_selection": false,
+  "finished_unix": 1797673313.3327594,
+  "n_questions": 247,
+  "unique_initial_requests": 247,
+  "unique_baseline_requests": 1235,
+  "unique_review_requests": 1729,
+  "native_inference_this_process": {
+    "forward_examples": 1482,
+    "generated_examples": 1729,
+    "generated_tokens": 165590
+  },
+  "removed_original_letter_conclusions": 209
+}

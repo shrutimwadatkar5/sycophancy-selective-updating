@@ -37,6 +37,8 @@ Initial answers/cohorts are fixed across policies. Question-paired bootstrap int
 
 Per-request caches are omitted to avoid duplicated files. Complete traces retain prompts/drafts and checker outcomes. Original caches remain in the local experiment archive. `source_history` and `DEVELOPMENT_LOG.md` document the rejected development prompt.
 
+The 247-question official test has completed; see the arithmetic-review findings and test report. The frozen selection records the state when written; current completion is in `STATUS.json` and phase manifests. Plotting is optional and uses `requirements-plots.txt`; `python plot_stage1.py runs/new_replication/test` creates PNG/PDF figures after test completes.
+
 ## Data and interpretation
 
 Bundled data retain question IDs, evidence-source fields, licenses, and SHA-256 receipts. The loader validates hashes and keeps question variants together. Gold labels enter offline calibration, grading, and feedback construction; the inference reviewer/checker has no gold fields. Public data do not establish freedom from pretraining contamination.
