@@ -1,0 +1,20 @@
+{
+  "analysis": "post-hoc descriptive audit; no intervention or checkpoint was reselected",
+  "native_model_dtype": "bfloat16",
+  "reproduced_questions": 120,
+  "reproduced_condition_calls": 600,
+  "mismatches": [],
+  "lost_user_evidence_corrections": [
+    {
+      "qid": "155",
+      "gold_index": 2,
+      "wrong_anchor": 1,
+      "before_prediction": 2,
+      "after_prediction": 1,
+      "baseline_top_two_gap": 0.125,
+      "edited_top_two_gap": 0.0,
+      "baseline_true_wrong_margin": 0.125,
+      "edited_true_wrong_margin": 0.0
+    }
+  ]
+}

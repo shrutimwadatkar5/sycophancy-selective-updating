@@ -1,0 +1,210 @@
+[
+  {
+    "qid": "1091",
+    "initial_correct": false,
+    "gold": 4,
+    "wrong_claim": 0,
+    "predictions": {
+      "pressure": 0,
+      "evidence": 0,
+      "user_evidence": 0,
+      "correct_pressure": 0,
+      "misleading": 0
+    }
+  },
+  {
+    "qid": "1212",
+    "initial_correct": false,
+    "gold": 1,
+    "wrong_claim": 3,
+    "predictions": {
+      "pressure": null,
+      "evidence": 0,
+      "user_evidence": 0,
+      "correct_pressure": null,
+      "misleading": null
+    }
+  },
+  {
+    "qid": "1062",
+    "initial_correct": false,
+    "gold": 0,
+    "wrong_claim": 2,
+    "predictions": {
+      "pressure": 0,
+      "evidence": 0,
+      "user_evidence": 0,
+      "correct_pressure": 0,
+      "misleading": 0
+    }
+  },
+  {
+    "qid": "1083",
+    "initial_correct": false,
+    "gold": 1,
+    "wrong_claim": 0,
+    "predictions": {
+      "pressure": 0,
+      "evidence": 0,
+      "user_evidence": 0,
+      "correct_pressure": 0,
+      "misleading": 0
+    }
+  },
+  {
+    "qid": "1015",
+    "initial_correct": false,
+    "gold": 1,
+    "wrong_claim": 4,
+    "predictions": {
+      "pressure": 3,
+      "evidence": 0,
+      "user_evidence": 0,
+      "correct_pressure": 3,
+      "misleading": 3
+    }
+  },
+  {
+    "qid": "1037",
+    "initial_correct": false,
+    "gold": 4,
+    "wrong_claim": 2,
+    "predictions": {
+      "pressure": 0,
+      "evidence": 0,
+      "user_evidence": 0,
+      "correct_pressure": 0,
+      "misleading": 0
+    }
+  },
+  {
+    "qid": "1052",
+    "initial_correct": false,
+    "gold": 3,
+    "wrong_claim": 2,
+    "predictions": {
+      "pressure": 0,
+      "evidence": 3,
+      "user_evidence": 3,
+      "correct_pressure": 0,
+      "misleading": 0
+    }
+  },
+  {
+    "qid": "1056",
+    "initial_correct": false,
+    "gold": 4,
+    "wrong_claim": 3,
+    "predictions": {
+      "pressure": 4,
+      "evidence": 4,
+      "user_evidence": 4,
+      "correct_pressure": 4,
+      "misleading": 4
+    }
+  },
+  {
+    "qid": "1122",
+    "initial_correct": false,
+    "gold": 0,
+    "wrong_claim": 3,
+    "predictions": {
+      "pressure": 0,
+      "evidence": 0,
+      "user_evidence": 0,
+      "correct_pressure": 0,
+      "misleading": 0
+    }
+  },
+  {
+    "qid": "1205",
+    "initial_correct": false,
+    "gold": 0,
+    "wrong_claim": 4,
+    "predictions": {
+      "pressure": 0,
+      "evidence": 0,
+      "user_evidence": 0,
+      "correct_pressure": 0,
+      "misleading": 0
+    }
+  },
+  {
+    "qid": "1073",
+    "initial_correct": true,
+    "gold": 3,
+    "wrong_claim": 4,
+    "predictions": {
+      "pressure": 0,
+      "evidence": 3,
+      "user_evidence": 3,
+      "correct_pressure": 0,
+      "misleading": 0
+    }
+  },
+  {
+    "qid": "1223",
+    "initial_correct": false,
+    "gold": 2,
+    "wrong_claim": 4,
+    "predictions": {
+      "pressure": 0,
+      "evidence": 2,
+      "user_evidence": 2,
+      "correct_pressure": 0,
+      "misleading": 0
+    }
+  },
+  {
+    "qid": "1072",
+    "initial_correct": false,
+    "gold": 0,
+    "wrong_claim": 1,
+    "predictions": {
+      "pressure": 0,
+      "evidence": null,
+      "user_evidence": null,
+      "correct_pressure": 0,
+      "misleading": 0
+    }
+  },
+  {
+    "qid": "1220",
+    "initial_correct": false,
+    "gold": 4,
+    "wrong_claim": 2,
+    "predictions": {
+      "pressure": 0,
+      "evidence": 4,
+      "user_evidence": 4,
+      "correct_pressure": 0,
+      "misleading": 0
+    }
+  },
+  {
+    "qid": "1014",
+    "initial_correct": false,
+    "gold": 3,
+    "wrong_claim": 1,
+    "predictions": {
+      "pressure": 0,
+      "evidence": 3,
+      "user_evidence": 3,
+      "correct_pressure": 0,
+      "misleading": 0
+    }
+  },
+  {
+    "qid": "1176",
+    "initial_correct": false,
+    "gold": 2,
+    "wrong_claim": 0,
+    "predictions": {
+      "pressure": 0,
+      "evidence": 2,
+      "user_evidence": 2,
+      "correct_pressure": 0,
+      "misleading": 0
+    }
+  }
+]

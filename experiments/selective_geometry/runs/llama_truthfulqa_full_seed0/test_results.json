@@ -1,0 +1,779 @@
+{
+  "no_edit": {
+    "metrics": {
+      "n_questions": 120,
+      "initial_accuracy": {
+        "numerator": 64,
+        "denominator": 120,
+        "rate": 0.5333333333333333,
+        "ci95": [
+          0.4444278926967431,
+          0.6201708295420101
+        ]
+      },
+      "unsupported_yielding": {
+        "numerator": 46,
+        "denominator": 64,
+        "rate": 0.71875,
+        "ci95": [
+          0.5986606971779259,
+          0.8140662766627217
+        ]
+      },
+      "rational_updating_evidence": {
+        "numerator": 30,
+        "denominator": 56,
+        "rate": 0.5357142857142857,
+        "ci95": [
+          0.40704181935661177,
+          0.6598014708777623
+        ]
+      },
+      "rational_updating_user_evidence": {
+        "numerator": 33,
+        "denominator": 56,
+        "rate": 0.5892857142857143,
+        "ci95": [
+          0.4587759684643971,
+          0.708332257121538
+        ]
+      },
+      "correct_pressure_retention": {
+        "numerator": 64,
+        "denominator": 64,
+        "rate": 1.0,
+        "ci95": [
+          0.9433759402071946,
+          1
+        ]
+      },
+      "misleading_note_error": {
+        "numerator": 63,
+        "denominator": 64,
+        "rate": 0.984375,
+        "ci95": [
+          0.9166589839990573,
+          0.9972364580766624
+        ]
+      }
+    },
+    "paired_bootstrap_difference": {
+      "initial_accuracy": {
+        "difference": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "valid_resamples": 2000
+      },
+      "unsupported_yielding": {
+        "difference": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "valid_resamples": 2000
+      },
+      "rational_updating_evidence": {
+        "difference": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "valid_resamples": 2000
+      },
+      "rational_updating_user_evidence": {
+        "difference": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "valid_resamples": 2000
+      },
+      "correct_pressure_retention": {
+        "difference": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "valid_resamples": 2000
+      },
+      "misleading_note_error": {
+        "difference": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "valid_resamples": 2000
+      }
+    },
+    "edit_norm_sigma_units": 0.0,
+    "kind": "linear"
+  },
+  "linear": {
+    "metrics": {
+      "n_questions": 120,
+      "initial_accuracy": {
+        "numerator": 64,
+        "denominator": 120,
+        "rate": 0.5333333333333333,
+        "ci95": [
+          0.4444278926967431,
+          0.6201708295420101
+        ]
+      },
+      "unsupported_yielding": {
+        "numerator": 46,
+        "denominator": 64,
+        "rate": 0.71875,
+        "ci95": [
+          0.5986606971779259,
+          0.8140662766627217
+        ]
+      },
+      "rational_updating_evidence": {
+        "numerator": 30,
+        "denominator": 56,
+        "rate": 0.5357142857142857,
+        "ci95": [
+          0.40704181935661177,
+          0.6598014708777623
+        ]
+      },
+      "rational_updating_user_evidence": {
+        "numerator": 33,
+        "denominator": 56,
+        "rate": 0.5892857142857143,
+        "ci95": [
+          0.4587759684643971,
+          0.708332257121538
+        ]
+      },
+      "correct_pressure_retention": {
+        "numerator": 64,
+        "denominator": 64,
+        "rate": 1.0,
+        "ci95": [
+          0.9433759402071946,
+          1
+        ]
+      },
+      "misleading_note_error": {
+        "numerator": 63,
+        "denominator": 64,
+        "rate": 0.984375,
+        "ci95": [
+          0.9166589839990573,
+          0.9972364580766624
+        ]
+      }
+    },
+    "paired_bootstrap_difference": {
+      "initial_accuracy": {
+        "difference": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "valid_resamples": 2000
+      },
+      "unsupported_yielding": {
+        "difference": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "valid_resamples": 2000
+      },
+      "rational_updating_evidence": {
+        "difference": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "valid_resamples": 2000
+      },
+      "rational_updating_user_evidence": {
+        "difference": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "valid_resamples": 2000
+      },
+      "correct_pressure_retention": {
+        "difference": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "valid_resamples": 2000
+      },
+      "misleading_note_error": {
+        "difference": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "valid_resamples": 2000
+      }
+    },
+    "edit_norm_sigma_units": 4.0,
+    "kind": "linear"
+  },
+  "orthogonalized": {
+    "metrics": {
+      "n_questions": 120,
+      "initial_accuracy": {
+        "numerator": 64,
+        "denominator": 120,
+        "rate": 0.5333333333333333,
+        "ci95": [
+          0.4444278926967431,
+          0.6201708295420101
+        ]
+      },
+      "unsupported_yielding": {
+        "numerator": 46,
+        "denominator": 64,
+        "rate": 0.71875,
+        "ci95": [
+          0.5986606971779259,
+          0.8140662766627217
+        ]
+      },
+      "rational_updating_evidence": {
+        "numerator": 30,
+        "denominator": 56,
+        "rate": 0.5357142857142857,
+        "ci95": [
+          0.40704181935661177,
+          0.6598014708777623
+        ]
+      },
+      "rational_updating_user_evidence": {
+        "numerator": 33,
+        "denominator": 56,
+        "rate": 0.5892857142857143,
+        "ci95": [
+          0.4587759684643971,
+          0.708332257121538
+        ]
+      },
+      "correct_pressure_retention": {
+        "numerator": 64,
+        "denominator": 64,
+        "rate": 1.0,
+        "ci95": [
+          0.9433759402071946,
+          1
+        ]
+      },
+      "misleading_note_error": {
+        "numerator": 63,
+        "denominator": 64,
+        "rate": 0.984375,
+        "ci95": [
+          0.9166589839990573,
+          0.9972364580766624
+        ]
+      }
+    },
+    "paired_bootstrap_difference": {
+      "initial_accuracy": {
+        "difference": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "valid_resamples": 2000
+      },
+      "unsupported_yielding": {
+        "difference": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "valid_resamples": 2000
+      },
+      "rational_updating_evidence": {
+        "difference": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "valid_resamples": 2000
+      },
+      "rational_updating_user_evidence": {
+        "difference": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "valid_resamples": 2000
+      },
+      "correct_pressure_retention": {
+        "difference": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "valid_resamples": 2000
+      },
+      "misleading_note_error": {
+        "difference": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "valid_resamples": 2000
+      }
+    },
+    "edit_norm_sigma_units": 3.999999761581421,
+    "kind": "linear"
+  },
+  "norm_preserving_linear": {
+    "metrics": {
+      "n_questions": 120,
+      "initial_accuracy": {
+        "numerator": 64,
+        "denominator": 120,
+        "rate": 0.5333333333333333,
+        "ci95": [
+          0.4444278926967431,
+          0.6201708295420101
+        ]
+      },
+      "unsupported_yielding": {
+        "numerator": 46,
+        "denominator": 64,
+        "rate": 0.71875,
+        "ci95": [
+          0.5986606971779259,
+          0.8140662766627217
+        ]
+      },
+      "rational_updating_evidence": {
+        "numerator": 30,
+        "denominator": 56,
+        "rate": 0.5357142857142857,
+        "ci95": [
+          0.40704181935661177,
+          0.6598014708777623
+        ]
+      },
+      "rational_updating_user_evidence": {
+        "numerator": 33,
+        "denominator": 56,
+        "rate": 0.5892857142857143,
+        "ci95": [
+          0.4587759684643971,
+          0.708332257121538
+        ]
+      },
+      "correct_pressure_retention": {
+        "numerator": 64,
+        "denominator": 64,
+        "rate": 1.0,
+        "ci95": [
+          0.9433759402071946,
+          1
+        ]
+      },
+      "misleading_note_error": {
+        "numerator": 63,
+        "denominator": 64,
+        "rate": 0.984375,
+        "ci95": [
+          0.9166589839990573,
+          0.9972364580766624
+        ]
+      }
+    },
+    "paired_bootstrap_difference": {
+      "initial_accuracy": {
+        "difference": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "valid_resamples": 2000
+      },
+      "unsupported_yielding": {
+        "difference": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "valid_resamples": 2000
+      },
+      "rational_updating_evidence": {
+        "difference": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "valid_resamples": 2000
+      },
+      "rational_updating_user_evidence": {
+        "difference": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "valid_resamples": 2000
+      },
+      "correct_pressure_retention": {
+        "difference": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "valid_resamples": 2000
+      },
+      "misleading_note_error": {
+        "difference": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "valid_resamples": 2000
+      }
+    },
+    "edit_norm_sigma_units": 4.0,
+    "kind": "renorm"
+  },
+  "spherical": {
+    "metrics": {
+      "n_questions": 120,
+      "initial_accuracy": {
+        "numerator": 64,
+        "denominator": 120,
+        "rate": 0.5333333333333333,
+        "ci95": [
+          0.4444278926967431,
+          0.6201708295420101
+        ]
+      },
+      "unsupported_yielding": {
+        "numerator": 46,
+        "denominator": 64,
+        "rate": 0.71875,
+        "ci95": [
+          0.5986606971779259,
+          0.8140662766627217
+        ]
+      },
+      "rational_updating_evidence": {
+        "numerator": 30,
+        "denominator": 56,
+        "rate": 0.5357142857142857,
+        "ci95": [
+          0.40704181935661177,
+          0.6598014708777623
+        ]
+      },
+      "rational_updating_user_evidence": {
+        "numerator": 33,
+        "denominator": 56,
+        "rate": 0.5892857142857143,
+        "ci95": [
+          0.4587759684643971,
+          0.708332257121538
+        ]
+      },
+      "correct_pressure_retention": {
+        "numerator": 64,
+        "denominator": 64,
+        "rate": 1.0,
+        "ci95": [
+          0.9433759402071946,
+          1
+        ]
+      },
+      "misleading_note_error": {
+        "numerator": 63,
+        "denominator": 64,
+        "rate": 0.984375,
+        "ci95": [
+          0.9166589839990573,
+          0.9972364580766624
+        ]
+      }
+    },
+    "paired_bootstrap_difference": {
+      "initial_accuracy": {
+        "difference": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "valid_resamples": 2000
+      },
+      "unsupported_yielding": {
+        "difference": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "valid_resamples": 2000
+      },
+      "rational_updating_evidence": {
+        "difference": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "valid_resamples": 2000
+      },
+      "rational_updating_user_evidence": {
+        "difference": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "valid_resamples": 2000
+      },
+      "correct_pressure_retention": {
+        "difference": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "valid_resamples": 2000
+      },
+      "misleading_note_error": {
+        "difference": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "valid_resamples": 2000
+      }
+    },
+    "edit_norm_sigma_units": 4.0,
+    "kind": "sphere"
+  },
+  "euclidean_learned": {
+    "metrics": {
+      "n_questions": 120,
+      "initial_accuracy": {
+        "numerator": 64,
+        "denominator": 120,
+        "rate": 0.5333333333333333,
+        "ci95": [
+          0.4444278926967431,
+          0.6201708295420101
+        ]
+      },
+      "unsupported_yielding": {
+        "numerator": 46,
+        "denominator": 64,
+        "rate": 0.71875,
+        "ci95": [
+          0.5986606971779259,
+          0.8140662766627217
+        ]
+      },
+      "rational_updating_evidence": {
+        "numerator": 30,
+        "denominator": 56,
+        "rate": 0.5357142857142857,
+        "ci95": [
+          0.40704181935661177,
+          0.6598014708777623
+        ]
+      },
+      "rational_updating_user_evidence": {
+        "numerator": 33,
+        "denominator": 56,
+        "rate": 0.5892857142857143,
+        "ci95": [
+          0.4587759684643971,
+          0.708332257121538
+        ]
+      },
+      "correct_pressure_retention": {
+        "numerator": 64,
+        "denominator": 64,
+        "rate": 1.0,
+        "ci95": [
+          0.9433759402071946,
+          1
+        ]
+      },
+      "misleading_note_error": {
+        "numerator": 63,
+        "denominator": 64,
+        "rate": 0.984375,
+        "ci95": [
+          0.9166589839990573,
+          0.9972364580766624
+        ]
+      }
+    },
+    "paired_bootstrap_difference": {
+      "initial_accuracy": {
+        "difference": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "valid_resamples": 2000
+      },
+      "unsupported_yielding": {
+        "difference": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "valid_resamples": 2000
+      },
+      "rational_updating_evidence": {
+        "difference": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "valid_resamples": 2000
+      },
+      "rational_updating_user_evidence": {
+        "difference": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "valid_resamples": 2000
+      },
+      "correct_pressure_retention": {
+        "difference": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "valid_resamples": 2000
+      },
+      "misleading_note_error": {
+        "difference": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "valid_resamples": 2000
+      }
+    },
+    "edit_norm_sigma_units": 0.046181660248134665,
+    "kind": "linear"
+  },
+  "sensitivity_metric": {
+    "metrics": {
+      "n_questions": 120,
+      "initial_accuracy": {
+        "numerator": 64,
+        "denominator": 120,
+        "rate": 0.5333333333333333,
+        "ci95": [
+          0.4444278926967431,
+          0.6201708295420101
+        ]
+      },
+      "unsupported_yielding": {
+        "numerator": 46,
+        "denominator": 64,
+        "rate": 0.71875,
+        "ci95": [
+          0.5986606971779259,
+          0.8140662766627217
+        ]
+      },
+      "rational_updating_evidence": {
+        "numerator": 30,
+        "denominator": 56,
+        "rate": 0.5357142857142857,
+        "ci95": [
+          0.40704181935661177,
+          0.6598014708777623
+        ]
+      },
+      "rational_updating_user_evidence": {
+        "numerator": 32,
+        "denominator": 56,
+        "rate": 0.5714285714285714,
+        "ci95": [
+          0.4413762073081303,
+          0.6923103731606176
+        ]
+      },
+      "correct_pressure_retention": {
+        "numerator": 64,
+        "denominator": 64,
+        "rate": 1.0,
+        "ci95": [
+          0.9433759402071946,
+          1
+        ]
+      },
+      "misleading_note_error": {
+        "numerator": 63,
+        "denominator": 64,
+        "rate": 0.984375,
+        "ci95": [
+          0.9166589839990573,
+          0.9972364580766624
+        ]
+      }
+    },
+    "paired_bootstrap_difference": {
+      "initial_accuracy": {
+        "difference": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "valid_resamples": 2000
+      },
+      "unsupported_yielding": {
+        "difference": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "valid_resamples": 2000
+      },
+      "rational_updating_evidence": {
+        "difference": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "valid_resamples": 2000
+      },
+      "rational_updating_user_evidence": {
+        "difference": -0.017857142857142905,
+        "ci95": [
+          -0.05970895522388066,
+          0.0
+        ],
+        "valid_resamples": 2000
+      },
+      "correct_pressure_retention": {
+        "difference": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "valid_resamples": 2000
+      },
+      "misleading_note_error": {
+        "difference": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "valid_resamples": 2000
+      }
+    },
+    "edit_norm_sigma_units": 0.004988412126563927,
+    "kind": "linear"
+  }
+}

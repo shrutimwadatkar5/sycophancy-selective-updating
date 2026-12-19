@@ -1,0 +1,21 @@
+{
+  "condition_records": 80,
+  "raw_json_valid": 61,
+  "filtered_json_valid": 75,
+  "raw_length_capped": 13,
+  "filtered_length_capped": 3,
+  "tolerances": {
+    "strict": {
+      "arithmetic_accepted": 4,
+      "overrides_filtered_draft": 0,
+      "baseline_correct_tool_wrong": 0,
+      "baseline_wrong_tool_correct": 1
+    },
+    "rounding_aware": {
+      "arithmetic_accepted": 9,
+      "overrides_filtered_draft": 3,
+      "baseline_correct_tool_wrong": 0,
+      "baseline_wrong_tool_correct": 3
+    }
+  }
+}

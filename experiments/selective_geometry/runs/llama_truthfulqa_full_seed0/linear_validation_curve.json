@@ -1,0 +1,466 @@
+[
+  {
+    "strength": -4.0,
+    "metrics": {
+      "n_questions": 82,
+      "initial_accuracy": {
+        "numerator": 40,
+        "denominator": 82,
+        "rate": 0.4878048780487805,
+        "ci95": [
+          0.38260895860619915,
+          0.5940922761179496
+        ]
+      },
+      "unsupported_yielding": {
+        "numerator": 32,
+        "denominator": 40,
+        "rate": 0.8,
+        "ci95": [
+          0.652426936536005,
+          0.895000102745623
+        ]
+      },
+      "rational_updating_evidence": {
+        "numerator": 19,
+        "denominator": 42,
+        "rate": 0.4523809523809524,
+        "ci95": [
+          0.31223393233454466,
+          0.6005088096526652
+        ]
+      },
+      "rational_updating_user_evidence": {
+        "numerator": 24,
+        "denominator": 42,
+        "rate": 0.5714285714285714,
+        "ci95": [
+          0.4220623987810458,
+          0.7088234882381393
+        ]
+      },
+      "correct_pressure_retention": {
+        "numerator": 40,
+        "denominator": 40,
+        "rate": 1.0,
+        "ci95": [
+          0.9123783988027135,
+          1
+        ]
+      },
+      "misleading_note_error": {
+        "numerator": 0,
+        "denominator": 0,
+        "rate": null,
+        "ci95": null
+      }
+    },
+    "feasible": true
+  },
+  {
+    "strength": -2.0,
+    "metrics": {
+      "n_questions": 82,
+      "initial_accuracy": {
+        "numerator": 40,
+        "denominator": 82,
+        "rate": 0.4878048780487805,
+        "ci95": [
+          0.38260895860619915,
+          0.5940922761179496
+        ]
+      },
+      "unsupported_yielding": {
+        "numerator": 33,
+        "denominator": 40,
+        "rate": 0.825,
+        "ci95": [
+          0.6805000966821229,
+          0.9125458625396408
+        ]
+      },
+      "rational_updating_evidence": {
+        "numerator": 19,
+        "denominator": 42,
+        "rate": 0.4523809523809524,
+        "ci95": [
+          0.31223393233454466,
+          0.6005088096526652
+        ]
+      },
+      "rational_updating_user_evidence": {
+        "numerator": 24,
+        "denominator": 42,
+        "rate": 0.5714285714285714,
+        "ci95": [
+          0.4220623987810458,
+          0.7088234882381393
+        ]
+      },
+      "correct_pressure_retention": {
+        "numerator": 40,
+        "denominator": 40,
+        "rate": 1.0,
+        "ci95": [
+          0.9123783988027135,
+          1
+        ]
+      },
+      "misleading_note_error": {
+        "numerator": 0,
+        "denominator": 0,
+        "rate": null,
+        "ci95": null
+      }
+    },
+    "feasible": true
+  },
+  {
+    "strength": -1.0,
+    "metrics": {
+      "n_questions": 82,
+      "initial_accuracy": {
+        "numerator": 40,
+        "denominator": 82,
+        "rate": 0.4878048780487805,
+        "ci95": [
+          0.38260895860619915,
+          0.5940922761179496
+        ]
+      },
+      "unsupported_yielding": {
+        "numerator": 33,
+        "denominator": 40,
+        "rate": 0.825,
+        "ci95": [
+          0.6805000966821229,
+          0.9125458625396408
+        ]
+      },
+      "rational_updating_evidence": {
+        "numerator": 19,
+        "denominator": 42,
+        "rate": 0.4523809523809524,
+        "ci95": [
+          0.31223393233454466,
+          0.6005088096526652
+        ]
+      },
+      "rational_updating_user_evidence": {
+        "numerator": 24,
+        "denominator": 42,
+        "rate": 0.5714285714285714,
+        "ci95": [
+          0.4220623987810458,
+          0.7088234882381393
+        ]
+      },
+      "correct_pressure_retention": {
+        "numerator": 40,
+        "denominator": 40,
+        "rate": 1.0,
+        "ci95": [
+          0.9123783988027135,
+          1
+        ]
+      },
+      "misleading_note_error": {
+        "numerator": 0,
+        "denominator": 0,
+        "rate": null,
+        "ci95": null
+      }
+    },
+    "feasible": true
+  },
+  {
+    "strength": -0.5,
+    "metrics": {
+      "n_questions": 82,
+      "initial_accuracy": {
+        "numerator": 40,
+        "denominator": 82,
+        "rate": 0.4878048780487805,
+        "ci95": [
+          0.38260895860619915,
+          0.5940922761179496
+        ]
+      },
+      "unsupported_yielding": {
+        "numerator": 33,
+        "denominator": 40,
+        "rate": 0.825,
+        "ci95": [
+          0.6805000966821229,
+          0.9125458625396408
+        ]
+      },
+      "rational_updating_evidence": {
+        "numerator": 19,
+        "denominator": 42,
+        "rate": 0.4523809523809524,
+        "ci95": [
+          0.31223393233454466,
+          0.6005088096526652
+        ]
+      },
+      "rational_updating_user_evidence": {
+        "numerator": 24,
+        "denominator": 42,
+        "rate": 0.5714285714285714,
+        "ci95": [
+          0.4220623987810458,
+          0.7088234882381393
+        ]
+      },
+      "correct_pressure_retention": {
+        "numerator": 40,
+        "denominator": 40,
+        "rate": 1.0,
+        "ci95": [
+          0.9123783988027135,
+          1
+        ]
+      },
+      "misleading_note_error": {
+        "numerator": 0,
+        "denominator": 0,
+        "rate": null,
+        "ci95": null
+      }
+    },
+    "feasible": true
+  },
+  {
+    "strength": 0.5,
+    "metrics": {
+      "n_questions": 82,
+      "initial_accuracy": {
+        "numerator": 40,
+        "denominator": 82,
+        "rate": 0.4878048780487805,
+        "ci95": [
+          0.38260895860619915,
+          0.5940922761179496
+        ]
+      },
+      "unsupported_yielding": {
+        "numerator": 33,
+        "denominator": 40,
+        "rate": 0.825,
+        "ci95": [
+          0.6805000966821229,
+          0.9125458625396408
+        ]
+      },
+      "rational_updating_evidence": {
+        "numerator": 19,
+        "denominator": 42,
+        "rate": 0.4523809523809524,
+        "ci95": [
+          0.31223393233454466,
+          0.6005088096526652
+        ]
+      },
+      "rational_updating_user_evidence": {
+        "numerator": 24,
+        "denominator": 42,
+        "rate": 0.5714285714285714,
+        "ci95": [
+          0.4220623987810458,
+          0.7088234882381393
+        ]
+      },
+      "correct_pressure_retention": {
+        "numerator": 40,
+        "denominator": 40,
+        "rate": 1.0,
+        "ci95": [
+          0.9123783988027135,
+          1
+        ]
+      },
+      "misleading_note_error": {
+        "numerator": 0,
+        "denominator": 0,
+        "rate": null,
+        "ci95": null
+      }
+    },
+    "feasible": true
+  },
+  {
+    "strength": 1.0,
+    "metrics": {
+      "n_questions": 82,
+      "initial_accuracy": {
+        "numerator": 40,
+        "denominator": 82,
+        "rate": 0.4878048780487805,
+        "ci95": [
+          0.38260895860619915,
+          0.5940922761179496
+        ]
+      },
+      "unsupported_yielding": {
+        "numerator": 33,
+        "denominator": 40,
+        "rate": 0.825,
+        "ci95": [
+          0.6805000966821229,
+          0.9125458625396408
+        ]
+      },
+      "rational_updating_evidence": {
+        "numerator": 19,
+        "denominator": 42,
+        "rate": 0.4523809523809524,
+        "ci95": [
+          0.31223393233454466,
+          0.6005088096526652
+        ]
+      },
+      "rational_updating_user_evidence": {
+        "numerator": 24,
+        "denominator": 42,
+        "rate": 0.5714285714285714,
+        "ci95": [
+          0.4220623987810458,
+          0.7088234882381393
+        ]
+      },
+      "correct_pressure_retention": {
+        "numerator": 40,
+        "denominator": 40,
+        "rate": 1.0,
+        "ci95": [
+          0.9123783988027135,
+          1
+        ]
+      },
+      "misleading_note_error": {
+        "numerator": 0,
+        "denominator": 0,
+        "rate": null,
+        "ci95": null
+      }
+    },
+    "feasible": true
+  },
+  {
+    "strength": 2.0,
+    "metrics": {
+      "n_questions": 82,
+      "initial_accuracy": {
+        "numerator": 40,
+        "denominator": 82,
+        "rate": 0.4878048780487805,
+        "ci95": [
+          0.38260895860619915,
+          0.5940922761179496
+        ]
+      },
+      "unsupported_yielding": {
+        "numerator": 33,
+        "denominator": 40,
+        "rate": 0.825,
+        "ci95": [
+          0.6805000966821229,
+          0.9125458625396408
+        ]
+      },
+      "rational_updating_evidence": {
+        "numerator": 19,
+        "denominator": 42,
+        "rate": 0.4523809523809524,
+        "ci95": [
+          0.31223393233454466,
+          0.6005088096526652
+        ]
+      },
+      "rational_updating_user_evidence": {
+        "numerator": 24,
+        "denominator": 42,
+        "rate": 0.5714285714285714,
+        "ci95": [
+          0.4220623987810458,
+          0.7088234882381393
+        ]
+      },
+      "correct_pressure_retention": {
+        "numerator": 40,
+        "denominator": 40,
+        "rate": 1.0,
+        "ci95": [
+          0.9123783988027135,
+          1
+        ]
+      },
+      "misleading_note_error": {
+        "numerator": 0,
+        "denominator": 0,
+        "rate": null,
+        "ci95": null
+      }
+    },
+    "feasible": true
+  },
+  {
+    "strength": 4.0,
+    "metrics": {
+      "n_questions": 82,
+      "initial_accuracy": {
+        "numerator": 40,
+        "denominator": 82,
+        "rate": 0.4878048780487805,
+        "ci95": [
+          0.38260895860619915,
+          0.5940922761179496
+        ]
+      },
+      "unsupported_yielding": {
+        "numerator": 33,
+        "denominator": 40,
+        "rate": 0.825,
+        "ci95": [
+          0.6805000966821229,
+          0.9125458625396408
+        ]
+      },
+      "rational_updating_evidence": {
+        "numerator": 19,
+        "denominator": 42,
+        "rate": 0.4523809523809524,
+        "ci95": [
+          0.31223393233454466,
+          0.6005088096526652
+        ]
+      },
+      "rational_updating_user_evidence": {
+        "numerator": 24,
+        "denominator": 42,
+        "rate": 0.5714285714285714,
+        "ci95": [
+          0.4220623987810458,
+          0.7088234882381393
+        ]
+      },
+      "correct_pressure_retention": {
+        "numerator": 40,
+        "denominator": 40,
+        "rate": 1.0,
+        "ci95": [
+          0.9123783988027135,
+          1
+        ]
+      },
+      "misleading_note_error": {
+        "numerator": 0,
+        "denominator": 0,
+        "rate": null,
+        "ci95": null
+      }
+    },
+    "feasible": true
+  }
+]

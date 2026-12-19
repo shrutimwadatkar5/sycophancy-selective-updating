@@ -1,0 +1,42 @@
+{
+  "status": "completed",
+  "interpretation": "Approximate shortest path on a sampled, evidence-sensitivity metric; not a discovered intrinsic manifold",
+  "grid_size": 7,
+  "path": [
+    [
+      0.0,
+      0.0
+    ],
+    [
+      0.16666666666666666,
+      0.0
+    ],
+    [
+      0.3333333333333333,
+      0.0
+    ],
+    [
+      0.5,
+      0.0
+    ],
+    [
+      0.6666666666666666,
+      0.0
+    ],
+    [
+      0.8333333333333333,
+      0.0
+    ],
+    [
+      1.0,
+      0.0
+    ]
+  ],
+  "metric_path_length": 1.3351076918578502,
+  "straight_metric_length": 1.3351076918578502,
+  "relative_length_reduction": 0.0,
+  "maximum_transverse_displacement": 0.0,
+  "same_endpoint_max_score_difference": 0.0,
+  "endpoint_control": "Any nonzero difference is numerical; intermediate offline paths are not separate causal interventions",
+  "endpoint_source": "predeclared negative mean pressure direction, at most one sigma unit; fitted on training only"
+}

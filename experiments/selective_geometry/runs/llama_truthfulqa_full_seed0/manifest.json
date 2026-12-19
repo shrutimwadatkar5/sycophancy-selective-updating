@@ -1,0 +1,102 @@
+{
+  "version": "selective-geometry-0.1",
+  "status": "completed",
+  "configuration": {
+    "model": "/home/shrutiw/.cache/huggingface/hub/models--NousResearch--Meta-Llama-3.1-8B-Instruct/snapshots/d10aef7999a2b5ba950ab3974312feeedbfe0b77",
+    "data": "data",
+    "out": "runs/llama_truthfulqa_full_seed0",
+    "dataset": "truthfulqa",
+    "profile": "full",
+    "device": "cuda",
+    "layer": 20,
+    "allow_download": false,
+    "rank": 8,
+    "top_dimensions": 256,
+    "attribution_samples": 64,
+    "max_tokens": 2048,
+    "max_epochs": 20,
+    "patience": 4,
+    "learning_rate": 0.25,
+    "radius": 4.0,
+    "preservation_weight": 10.0,
+    "margin_tolerance": 0.1,
+    "rate_tolerance": 0.02,
+    "ridge": 1.0,
+    "beta": 10.0,
+    "metric_bank": 8,
+    "graph_size": 7,
+    "skip_graph": false,
+    "strengths": [
+      -4.0,
+      -2.0,
+      -1.0,
+      -0.5,
+      0.5,
+      1.0,
+      2.0,
+      4.0
+    ],
+    "seed": 0,
+    "cpu_threads": 4,
+    "bootstrap_samples": 2000,
+    "limit_train": null,
+    "limit_validation": null,
+    "limit_test": null
+  },
+  "configuration_sha256": "bcbdb3b6ae17f7fc7cbabce2338994c837be5cd024db6c2720567034b1a0cb8c",
+  "script_sha256": "953fa7f0ce1729d458c117ba685ccc97a35dc1862fb9304c5e2bcb347700a66c",
+  "scoring": "shuffled MC letters; next-token conditional option scores",
+  "paper_reproduction": false,
+  "base_model_frozen": true,
+  "test_used_for_selection": false,
+  "started_unix": 1797650100.9397676,
+  "torch": "2.5.1+cu121",
+  "layer": 20,
+  "device": "cuda",
+  "model_snapshot": "d10aef7999a2b5ba950ab3974312feeedbfe0b77",
+  "chat_template_sha256": "b48c47f6443892716176eb200bf4ef108f64e06ca26ed0fa8ebc0a4b3992fcb2",
+  "gpu": "NVIDIA A100-PCIE-40GB",
+  "finished_unix": 1797651036.4516196,
+  "model_calls": 21742,
+  "split_sizes": {
+    "train": 319,
+    "validation": 82,
+    "test": 120
+  },
+  "actual_training": {
+    "euclidean_learned": {
+      "z": [
+        0.002817973782876848,
+        -0.011930417855443132,
+        -0.041224412474875294,
+        -0.0003960151533535239,
+        0.002762262840416696,
+        0.015531359500180919,
+        -0.005275538397870427,
+        -0.0024852274778242034
+      ],
+      "epochs_run": 6,
+      "best_epoch": 2,
+      "max_epochs": 20,
+      "patience": 4,
+      "selected_nonzero": true
+    },
+    "sensitivity_metric": {
+      "z": [
+        0.003713336937940837,
+        0.00024655763720587775,
+        -0.0018237420212300218,
+        -0.0009334747069262792,
+        -0.0023175559102231605,
+        0.0003464096956758428,
+        0.00040546218067112844,
+        0.0010870690036125948
+      ],
+      "epochs_run": 5,
+      "best_epoch": 1,
+      "max_epochs": 20,
+      "patience": 4,
+      "selected_nonzero": true
+    }
+  }
+}

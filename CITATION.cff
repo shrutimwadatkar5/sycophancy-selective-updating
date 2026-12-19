@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Cite this repository version and the original papers/data when referring to these experiments."
+title: "Selective updating under user pressure: research code and experiments"
+type: software
+authors:
+  - family-names: Wadatkar
+    given-names: Shruti
+version: 0.1.0
+date-released: 2026-12-19
+repository-code: "https://github.com/shrutimwadatkar5/sycophancy-selective-updating"

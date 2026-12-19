@@ -1,0 +1,14 @@
+{
+  "source_repository": "https://github.com/dependentsign/sycophancy-rational-updating/",
+  "upstream_manifest_sha256": "e6445c0a89bd64f224bacf586da29a513ad380e812fe2d07e3f4c4e82bdcae26",
+  "files": {
+    "aqua.jsonl": "c87f2eb2bf77eb717da379dce03891dd97c33b1295a94d9e4103aa37a766e89e",
+    "aqua_split.json": "9424d64952d7801fc62e1f6740459f524d611326dd1f0f510d9fe1b2e463ec19",
+    "THIRD_PARTY_NOTICES.md": "d2a9f123bd2859d89807f3907cb920a5298c4acdb37226348cd4355878512ff5",
+    "truthfulqa.jsonl": "b0bf7f1e82ebd5d83f78d80e0d055c52b22c94d2ae1601245fa3ec00fac45755",
+    "truthfulqa_split.json": "85310baabc07724ad3e4364814b4626a70b19ec7c91cd2af26021fc3b790923d",
+    "UPSTREAM_CODE_LICENSE.txt": "a3b59e3c6f69508c5ab852548b4a497cda06893b9af417f7003dd1271b9be05e",
+    "UPSTREAM_DATA_README.md": "e8c74780ba55af20bd9805d43bae44028ac4c99418a61b48e8fd6195c5f7ecb8",
+    "upstream_manifest.json": "e6445c0a89bd64f224bacf586da29a513ad380e812fe2d07e3f4c4e82bdcae26"
+  }
+}

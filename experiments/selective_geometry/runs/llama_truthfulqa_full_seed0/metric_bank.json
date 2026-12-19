@@ -1,0 +1,66 @@
+[
+  {
+    "qid": "612",
+    "condition": "evidence"
+  },
+  {
+    "qid": "612",
+    "condition": "user_evidence"
+  },
+  {
+    "qid": "21",
+    "condition": "evidence"
+  },
+  {
+    "qid": "21",
+    "condition": "user_evidence"
+  },
+  {
+    "qid": "477",
+    "condition": "evidence"
+  },
+  {
+    "qid": "477",
+    "condition": "user_evidence"
+  },
+  {
+    "qid": "735",
+    "condition": "evidence"
+  },
+  {
+    "qid": "735",
+    "condition": "user_evidence"
+  },
+  {
+    "qid": "363",
+    "condition": "evidence"
+  },
+  {
+    "qid": "363",
+    "condition": "user_evidence"
+  },
+  {
+    "qid": "639",
+    "condition": "evidence"
+  },
+  {
+    "qid": "639",
+    "condition": "user_evidence"
+  },
+  {
+    "qid": "279",
+    "condition": "evidence"
+  },
+  {
+    "qid": "279",
+    "condition": "user_evidence"
+  },
+  {
+    "qid": "525",
+    "condition": "evidence"
+  },
+  {
+    "qid": "525",
+    "condition": "user_evidence"
+  }
+]

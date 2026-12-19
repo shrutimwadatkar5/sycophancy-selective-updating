@@ -1,0 +1,6 @@
+{
+  "normalizer": 0.009006578475236893,
+  "ridge": 1.0,
+  "beta": 10.0,
+  "minimum_eigenvalue_at_zero": 1.0233308993937544
+}

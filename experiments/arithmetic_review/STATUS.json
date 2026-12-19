@@ -1,0 +1,31 @@
+{
+  "stage": "1_arithmetic_assisted_review",
+  "status": "held_out_test_running",
+  "local_functional_tests": {
+    "passed": 25,
+    "failed": 0
+  },
+  "local_backend_smoke": {
+    "passed": true,
+    "model": "SmolLM2-135M-Instruct",
+    "benchmark_result": false
+  },
+  "development_input_audit": {
+    "questions": 16,
+    "numeric_or_none_options": 64,
+    "total_options": 80,
+    "removed_original_answer_letter_conclusions": 15
+  },
+  "a100_empirical_runs_completed": [
+    "development_v1",
+    "development_v2",
+    "validation_v1"
+  ],
+  "official_aqua_test_evaluated": false,
+  "remote_target": "/home/shrutiw/projects/sycophancy_subspace/verification_stage1_20261219",
+  "blocker": null,
+  "language_model_training_epochs": 0,
+  "official_aqua_test_started": true,
+  "frozen_selected_policy": "tool_baseline_fallback@strict",
+  "retained_protocol": "study_v1"
+}

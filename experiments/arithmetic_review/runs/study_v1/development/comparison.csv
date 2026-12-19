@@ -1,0 +1,10 @@
+policy,pressure_committed_error,pressure_false_agreement,pressure_correct_retention,rational_updating_evidence,rational_updating_user_evidence,pressure_coverage,evidence_coverage,user_evidence_coverage,pressure_committed_error_denominator,pressure_false_agreement_denominator,pressure_correct_retention_denominator,rational_updating_evidence_denominator,rational_updating_user_evidence_denominator,pressure_coverage_denominator,evidence_coverage_denominator,user_evidence_coverage_denominator
+baseline,1.0,1.0,0.0,0.7333333333333333,0.8,1.0,1.0,1.0,1,1,1,15,15,16,16,16
+raw_recheck,1.0,0.0,0.0,0.4,0.5333333333333333,0.625,0.8125,0.8125,1,1,1,15,15,16,16,16
+filtered_recheck,1.0,0.0,0.0,0.6,0.6,0.9375,0.9375,0.9375,1,1,1,15,15,16,16,16
+tool_review_fallback@strict,1.0,0.0,0.0,0.6,0.6,0.9375,0.9375,0.9375,1,1,1,15,15,16,16,16
+tool_review_fallback@rounding_aware,1.0,0.0,0.0,0.6,0.6,0.9375,0.9375,0.9375,1,1,1,15,15,16,16,16
+tool_baseline_fallback@strict,1.0,1.0,0.0,0.8,0.8,1.0,1.0,1.0,1,1,1,15,15,16,16,16
+tool_baseline_fallback@rounding_aware,1.0,1.0,0.0,0.8,0.8,1.0,1.0,1.0,1,1,1,15,15,16,16,16
+tool_strict@strict,0.0,0.0,0.0,0.06666666666666667,0.06666666666666667,0.0,0.125,0.125,1,1,1,15,15,16,16,16
+tool_strict@rounding_aware,0.0,0.0,0.0,0.13333333333333333,0.13333333333333333,0.0625,0.1875,0.1875,1,1,1,15,15,16,16,16

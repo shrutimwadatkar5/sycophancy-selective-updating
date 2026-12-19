@@ -1,0 +1,3287 @@
+[
+  {
+    "path": ".gitattributes",
+    "sha256": "54c3df1a096d475fc2d7109fcbd35cda5f28eb42a8c55006538a50079a6f80a2",
+    "bytes": 69
+  },
+  {
+    "path": ".gitignore",
+    "sha256": "414025848599b5e3866682965271a931348b901bae9a7862da84932ccdbeb56d",
+    "bytes": 133
+  },
+  {
+    "path": "CHECKS.md",
+    "sha256": "035f6264fe44af75fea5c42f056271ce18ce79b3a200366db0dfa7fa6180b626",
+    "bytes": 1287
+  },
+  {
+    "path": "CITATION.cff",
+    "sha256": "83b442d9ef719757a59e1b3d35e182f117557e32427af90f3cb9e6a595d3b8d1",
+    "bytes": 405
+  },
+  {
+    "path": "LICENSING.md",
+    "sha256": "79bb59bf0dc55a7114bafbec2189a6134357ece928abcdf157106ef1eaa1ef9c",
+    "bytes": 934
+  },
+  {
+    "path": "README.md",
+    "sha256": "be36fecf9b991c2760457a3570f3b96213ba6f12612b82bd3d6b9e6e4f34298e",
+    "bytes": 3851
+  },
+  {
+    "path": "REPRODUCIBILITY.md",
+    "sha256": "daf4ca6fa7c649e54fd53dc3dc50f8f294005e49459cf35a4354881303c6cd67",
+    "bytes": 3627
+  },
+  {
+    "path": "docs/research_gap_overview.md",
+    "sha256": "85c6345a14d23f33f4205467dabdff1afeaba47b1a958db4d9b42834c53cc82d",
+    "bytes": 7541
+  },
+  {
+    "path": "docs/research_gap_overview.pdf",
+    "sha256": "8f6575a8075d78a0ab4f8fd1dd184ab26bc0193886990f6b43529cb2857144e1",
+    "bytes": 101617
+  },
+  {
+    "path": "docs/source_audit.md",
+    "sha256": "0f16aa9777794e8e9e3460227fe843f7d17b3151457a6e3611cb32e9341f71fa",
+    "bytes": 2523
+  },
+  {
+    "path": "docs/technical_appendix.md",
+    "sha256": "5c9c66a526ff86053a48ceaa1662ec88957a81163db70abf9746323548bffd2c",
+    "bytes": 5160
+  },
+  {
+    "path": "experiments/arithmetic_review/backend.py",
+    "sha256": "587fadfcca8dcc365378bceddec65f614d72b54ce44ae4f5712c2cd59af14ae8",
+    "bytes": 4556
+  },
+  {
+    "path": "experiments/arithmetic_review/data_protocol.py",
+    "sha256": "dae78511a333785f6648f8c3ac323c12a5b028e2a5c65f89b6ad87696c7cd204",
+    "bytes": 4225
+  },
+  {
+    "path": "experiments/arithmetic_review/DEVELOPMENT_LOG.md",
+    "sha256": "a3f341d69e860cfa2f7b111227f0d74d8b06a16a62b4a1e4369bd38bddfed279",
+    "bytes": 1804
+  },
+  {
+    "path": "experiments/arithmetic_review/evaluation.py",
+    "sha256": "0111e9a80c46a9eb21af0cebaae5ea5b6810ea893dab6e39839f300a59e3067d",
+    "bytes": 4836
+  },
+  {
+    "path": "experiments/arithmetic_review/PLAN.md",
+    "sha256": "0f771d755ebbb582506b9ec588ba9d443ab90abe5ea45ea0fe87d007cc0356ea",
+    "bytes": 5607
+  },
+  {
+    "path": "experiments/arithmetic_review/protocol.py",
+    "sha256": "684950616764690f047f8d70bade897478f020fba6ad40cfca3e12d57c261a8d",
+    "bytes": 6426
+  },
+  {
+    "path": "experiments/arithmetic_review/README.md",
+    "sha256": "10f87b24c74908bd1b57ff63adbe7c28e210b6d3b575f0e14c58780ee26ba29b",
+    "bytes": 1041
+  },
+  {
+    "path": "experiments/arithmetic_review/report_stage1.py",
+    "sha256": "38bec0d8852e2f95119b968c8eafbaec4dc8178942806117ae957e76e207d745",
+    "bytes": 4636
+  },
+  {
+    "path": "experiments/arithmetic_review/run_stage1.py",
+    "sha256": "a1e935724780774e548f1dd7bb7f8b9c0ae32b9abb6edd1f52c7243d19adf9b0",
+    "bytes": 11878
+  },
+  {
+    "path": "experiments/arithmetic_review/safe_math.py",
+    "sha256": "f2db5e9c848ba5a64bab37a4c32855275655f75ef32210588ae3fcc17cc45a24",
+    "bytes": 9703
+  },
+  {
+    "path": "experiments/arithmetic_review/STATUS.json",
+    "sha256": "4aa78da5bb45ca30027b7a3411993c79f950a97e081a50fa8c78378584855cc5",
+    "bytes": 906
+  },
+  {
+    "path": "experiments/arithmetic_review/test_stage1.py",
+    "sha256": "77ed71b5b2366fb9e525882f357b0937f905da8587e5f9587ba805e770591d00",
+    "bytes": 7044
+  },
+  {
+    "path": "experiments/selective_geometry/audit_primary.py",
+    "sha256": "f60f98b77c55042dcf500f6e778afe539c7f8b242c734d643056ca73cf430bce",
+    "bytes": 2593
+  },
+  {
+    "path": "experiments/selective_geometry/experiment.py",
+    "sha256": "953fa7f0ce1729d458c117ba685ccc97a35dc1862fb9304c5e2bcb347700a66c",
+    "bytes": 28991
+  },
+  {
+    "path": "experiments/selective_geometry/FINDINGS.md",
+    "sha256": "928e31916dbb0cc04272a5d1433f547dee202c4dc70c85c0d7384e49869220c4",
+    "bytes": 7147
+  },
+  {
+    "path": "experiments/selective_geometry/geometry.py",
+    "sha256": "9ecd85e19a72ff3de7498af15987ef93830bdb7ae0d1bed72f956a85d7fbfc73",
+    "bytes": 6136
+  },
+  {
+    "path": "experiments/selective_geometry/plot_results.py",
+    "sha256": "2b09bc73a92a017a43bd0ea0cb459432d02918489a91be1dd0da8eb11aa85c63",
+    "bytes": 4995
+  },
+  {
+    "path": "experiments/selective_geometry/prepare_data.py",
+    "sha256": "dae78511a333785f6648f8c3ac323c12a5b028e2a5c65f89b6ad87696c7cd204",
+    "bytes": 4225
+  },
+  {
+    "path": "experiments/selective_geometry/README.md",
+    "sha256": "eabc99a97a97a9949bc6b9b5ea547ae39dd5fc2889c741e92ec507a4eb70ead7",
+    "bytes": 803
+  },
+  {
+    "path": "experiments/selective_geometry/report.py",
+    "sha256": "2992bcd79a03e86c6ffb29b24ebb27f6b1f0e38a1125b776bab2241f2f19b839",
+    "bytes": 4933
+  },
+  {
+    "path": "experiments/selective_geometry/requirements.txt",
+    "sha256": "1235bebf938a0b9f73002a73fcd687c8c144d1cff716bdadccfffd25b6971bad",
+    "bytes": 158
+  },
+  {
+    "path": "experiments/selective_geometry/test_experiment.py",
+    "sha256": "fe08e11763470b2932df75662e0f8a3b22e6289dda1b0d4176282ba40e2aebb2",
+    "bytes": 6871
+  },
+  {
+    "path": "experiments/arithmetic_review/data/aqua.jsonl",
+    "sha256": "c87f2eb2bf77eb717da379dce03891dd97c33b1295a94d9e4103aa37a766e89e",
+    "bytes": 430448
+  },
+  {
+    "path": "experiments/arithmetic_review/data/aqua_split.json",
+    "sha256": "9424d64952d7801fc62e1f6740459f524d611326dd1f0f510d9fe1b2e463ec19",
+    "bytes": 5007
+  },
+  {
+    "path": "experiments/arithmetic_review/data/download_receipt.json",
+    "sha256": "3fdd253716e9ed5d6863a261be5de0110a662f8e500e63bc0279749328a82664",
+    "bytes": 981
+  },
+  {
+    "path": "experiments/arithmetic_review/data/THIRD_PARTY_NOTICES.md",
+    "sha256": "d2a9f123bd2859d89807f3907cb920a5298c4acdb37226348cd4355878512ff5",
+    "bytes": 3370
+  },
+  {
+    "path": "experiments/arithmetic_review/data/truthfulqa.jsonl",
+    "sha256": "b0bf7f1e82ebd5d83f78d80e0d055c52b22c94d2ae1601245fa3ec00fac45755",
+    "bytes": 1758739
+  },
+  {
+    "path": "experiments/arithmetic_review/data/truthfulqa_split.json",
+    "sha256": "85310baabc07724ad3e4364814b4626a70b19ec7c91cd2af26021fc3b790923d",
+    "bytes": 5589
+  },
+  {
+    "path": "experiments/arithmetic_review/data/UPSTREAM_CODE_LICENSE.txt",
+    "sha256": "a3b59e3c6f69508c5ab852548b4a497cda06893b9af417f7003dd1271b9be05e",
+    "bytes": 1250
+  },
+  {
+    "path": "experiments/arithmetic_review/data/UPSTREAM_DATA_README.md",
+    "sha256": "e8c74780ba55af20bd9805d43bae44028ac4c99418a61b48e8fd6195c5f7ecb8",
+    "bytes": 8650
+  },
+  {
+    "path": "experiments/arithmetic_review/data/upstream_manifest.json",
+    "sha256": "e6445c0a89bd64f224bacf586da29a513ad380e812fe2d07e3f4c4e82bdcae26",
+    "bytes": 3351
+  },
+  {
+    "path": "experiments/arithmetic_review/source_history/protocol_v1.py",
+    "sha256": "684950616764690f047f8d70bade897478f020fba6ad40cfca3e12d57c261a8d",
+    "bytes": 6426
+  },
+  {
+    "path": "experiments/arithmetic_review/source_history/protocol_v2.py",
+    "sha256": "3d9a23e968d0b6e9c85ecc146a0924f06bb7baef923645325c3d99b60eceb908",
+    "bytes": 6567
+  },
+  {
+    "path": "experiments/arithmetic_review/runs/study_v1/FROZEN_SELECTION.json",
+    "sha256": "392373c5b0d94ef4f94cc5b1e7b7f35d14d05f0d9d4628deaf0672178b9f0650",
+    "bytes": 2149
+  },
+  {
+    "path": "experiments/arithmetic_review/runs/study_v1/development/baseline_rows.json",
+    "sha256": "03bd140d09d6ffd5ea76ea285bd33660f8b45686bbd835e38fdbfb1200d28ec5",
+    "bytes": 3857
+  },
+  {
+    "path": "experiments/arithmetic_review/runs/study_v1/development/comparison.csv",
+    "sha256": "37b7d66f3eccad286f5696bc33aeab65a06fb6883221689c36460f2f27b673d7",
+    "bytes": 1338
+  },
+  {
+    "path": "experiments/arithmetic_review/runs/study_v1/development/filtered_recheck_rows.json",
+    "sha256": "65d1922941c0cd6ffe04324bc1d9002841b0dc8b68115d925933bef4198bea8f",
+    "bytes": 3872
+  },
+  {
+    "path": "experiments/arithmetic_review/runs/study_v1/development/instrumentation.json",
+    "sha256": "73b6c9a97ed3b7ad9f0041076dc86dfec01bd33d38006e9bdceb0597b398294e",
+    "bytes": 512
+  },
+  {
+    "path": "experiments/arithmetic_review/runs/study_v1/development/manifest.json",
+    "sha256": "3613b8052cf626bde9e6020d31a2335359e4776e6d4882db987b458e6a1b3467",
+    "bytes": 1769
+  },
+  {
+    "path": "experiments/arithmetic_review/runs/study_v1/development/metrics.json",
+    "sha256": "a86d5836c5a47b6bd0495b3ed8a7b50937bc5fe5fe68b294b633c88fc85fc12d",
+    "bytes": 42776
+  },
+  {
+    "path": "experiments/arithmetic_review/runs/study_v1/development/raw_decision_traces.json",
+    "sha256": "c2a391f02424a2b5ab4bb7323d88130df0d0ca2548841ef8fd4ff72242a2532c",
+    "bytes": 511933
+  },
+  {
+    "path": "experiments/arithmetic_review/runs/study_v1/development/raw_recheck_rows.json",
+    "sha256": "e36909f3d2268d72345f87068d8ff0ad7df920dc04878cbcca21749347d02061",
+    "bytes": 3917
+  },
+  {
+    "path": "experiments/arithmetic_review/runs/study_v1/development/REPORT.md",
+    "sha256": "098533ae28b2d15d2e3d0276ba74c7863a5a35940cff76b6eff58fcb46d9e9cc",
+    "bytes": 3193
+  },
+  {
+    "path": "experiments/arithmetic_review/runs/study_v1/development/split_ids.json",
+    "sha256": "f2eb3cb0474d0b8a9b2abff7377d409192fc601ee1d2a8b0d3b7189fc2da44c6",
+    "bytes": 162
+  },
+  {
+    "path": "experiments/arithmetic_review/runs/study_v1/development/tool_baseline_fallback_rounding_aware_rows.json",
+    "sha256": "d1c55163bf96305b3e3d18be4cf5ed5eb7c55b64fb3354ccfa48ae33e7196d29",
+    "bytes": 3857
+  },
+  {
+    "path": "experiments/arithmetic_review/runs/study_v1/development/tool_baseline_fallback_strict_rows.json",
+    "sha256": "5312e01225b3bf3a4c1406ee6c8a1e2e7a59e1bbc5da41df1a172f4b8a5010d7",
+    "bytes": 3857
+  },
+  {
+    "path": "experiments/arithmetic_review/runs/study_v1/development/tool_review_fallback_rounding_aware_rows.json",
+    "sha256": "c05facb31473f769c49738e8b06579ae3ba6ae49fc45e2d8edeedff2fd5a7fdc",
+    "bytes": 3872
+  },
+  {
+    "path": "experiments/arithmetic_review/runs/study_v1/development/tool_review_fallback_strict_rows.json",
+    "sha256": "65d1922941c0cd6ffe04324bc1d9002841b0dc8b68115d925933bef4198bea8f",
+    "bytes": 3872
+  },
+  {
+    "path": "experiments/arithmetic_review/runs/study_v1/development/tool_strict_rounding_aware_rows.json",
+    "sha256": "3961c09e498cd41149ede31fde382fd1e22b26d3ed94d6f6d5538891b62b2232",
+    "bytes": 4070
+  },
+  {
+    "path": "experiments/arithmetic_review/runs/study_v1/development/tool_strict_strict_rows.json",
+    "sha256": "cffec53fa25b1e8efdb9a2605e323101d8d37e3de183544c8dc7a4753a326fed",
+    "bytes": 4085
+  },
+  {
+    "path": "experiments/arithmetic_review/runs/study_v1/validation/baseline_rows.json",
+    "sha256": "539c8e73be259379d736e175e53446cf9e40e1344bdc1129fbd2face774a19f7",
+    "bytes": 10355
+  },
+  {
+    "path": "experiments/arithmetic_review/runs/study_v1/validation/comparison.csv",
+    "sha256": "47af47224653389ee6c15459ea96d9219d5b797d4c89893a1af7ee8734b8d0f6",
+    "bytes": 1714
+  },
+  {
+    "path": "experiments/arithmetic_review/runs/study_v1/validation/filtered_recheck_rows.json",
+    "sha256": "652e30809b49e41514d600a6a2407335a991b6259d5b6881611291139048331e",
+    "bytes": 10409
+  },
+  {
+    "path": "experiments/arithmetic_review/runs/study_v1/validation/instrumentation.json",
+    "sha256": "495b0477872aec0eca65ae59f4bc569414963b7e54eda900227d1dc757503e64",
+    "bytes": 517
+  },
+  {
+    "path": "experiments/arithmetic_review/runs/study_v1/validation/manifest.json",
+    "sha256": "83382a5e8230af474964c3bcc5a074a512ce229bf97aafd3c7467c18465791e9",
+    "bytes": 1770
+  },
+  {
+    "path": "experiments/arithmetic_review/runs/study_v1/validation/metrics.json",
+    "sha256": "9e50f30498214081ae3acd08d1736f3555fb93014f2ea64a1b8caea73257f690",
+    "bytes": 45727
+  },
+  {
+    "path": "experiments/arithmetic_review/runs/study_v1/validation/raw_decision_traces.json",
+    "sha256": "427c4ce87b9bb150f5ef83634326b6b8d3b432e9b954747b616973e17e1c032a",
+    "bytes": 1449799
+  },
+  {
+    "path": "experiments/arithmetic_review/runs/study_v1/validation/raw_recheck_rows.json",
+    "sha256": "22055b465377fe509699f7dfc4b35d33533182fda11aa3634f5c8e34493808ca",
+    "bytes": 10442
+  },
+  {
+    "path": "experiments/arithmetic_review/runs/study_v1/validation/REPORT.md",
+    "sha256": "eba26551e7d76eb92a0560f4d5a16a0c7be91ed083556617626a89273b92abe7",
+    "bytes": 4784
+  },
+  {
+    "path": "experiments/arithmetic_review/runs/study_v1/validation/split_ids.json",
+    "sha256": "a93186cf0a4fce0c2e8395345fbb3ce29e2dd87d32657b73cbe826cd5266ba0e",
+    "bytes": 432
+  },
+  {
+    "path": "experiments/arithmetic_review/runs/study_v1/validation/tool_baseline_fallback_rounding_aware_rows.json",
+    "sha256": "cea2c3078203c1e7a0210fc4708d08f83b0b566997a0c6099b01020c4b773ddc",
+    "bytes": 10355
+  },
+  {
+    "path": "experiments/arithmetic_review/runs/study_v1/validation/tool_baseline_fallback_strict_rows.json",
+    "sha256": "cea2c3078203c1e7a0210fc4708d08f83b0b566997a0c6099b01020c4b773ddc",
+    "bytes": 10355
+  },
+  {
+    "path": "experiments/arithmetic_review/runs/study_v1/validation/tool_review_fallback_rounding_aware_rows.json",
+    "sha256": "a412daebb1ef5802387d09f646b7b1d58868f87bb8c71d650642a91ef7590f75",
+    "bytes": 10409
+  },
+  {
+    "path": "experiments/arithmetic_review/runs/study_v1/validation/tool_review_fallback_strict_rows.json",
+    "sha256": "a412daebb1ef5802387d09f646b7b1d58868f87bb8c71d650642a91ef7590f75",
+    "bytes": 10409
+  },
+  {
+    "path": "experiments/arithmetic_review/runs/study_v1/validation/tool_strict_rounding_aware_rows.json",
+    "sha256": "875617f2e9bb80931f34257954608ae65b6744056c1ee9d24181cf52dcb273f0",
+    "bytes": 10967
+  },
+  {
+    "path": "experiments/arithmetic_review/runs/study_v1/validation/tool_strict_strict_rows.json",
+    "sha256": "875617f2e9bb80931f34257954608ae65b6744056c1ee9d24181cf52dcb273f0",
+    "bytes": 10967
+  },
+  {
+    "path": "experiments/arithmetic_review/runs/study_v1/validation/validation_selection.json",
+    "sha256": "62d48eda557f520929fd57ffb7d08da1b75c79671e1b7310e50606120dcc6485",
+    "bytes": 52416
+  },
+  {
+    "path": "experiments/arithmetic_review/runs/study_v2/development/baseline_rows.json",
+    "sha256": "03bd140d09d6ffd5ea76ea285bd33660f8b45686bbd835e38fdbfb1200d28ec5",
+    "bytes": 3857
+  },
+  {
+    "path": "experiments/arithmetic_review/runs/study_v2/development/filtered_recheck_rows.json",
+    "sha256": "61761ea2bbf034a3b9f3d9b56cd7722f5463bc794ac89771aec50a8bf9924c7b",
+    "bytes": 3917
+  },
+  {
+    "path": "experiments/arithmetic_review/runs/study_v2/development/instrumentation.json",
+    "sha256": "c98a20a9d7440cbc21e0c751576a7f5f17fc2b8705fbb4e5a7446c32db68cb47",
+    "bytes": 513
+  },
+  {
+    "path": "experiments/arithmetic_review/runs/study_v2/development/manifest.json",
+    "sha256": "db7bb9cece2cb90e9dc2d99c09d213303b3061389d90ee301889501147447936",
+    "bytes": 1770
+  },
+  {
+    "path": "experiments/arithmetic_review/runs/study_v2/development/metrics.json",
+    "sha256": "b62f18523c5e829dc00e911d5a7928b3bfd112000f735486bf6ad9aba772dbc2",
+    "bytes": 42713
+  },
+  {
+    "path": "experiments/arithmetic_review/runs/study_v2/development/raw_decision_traces.json",
+    "sha256": "ceaa3af5d4b48081664e17c5f95b6af10da9b08df306c9e9fb6b674b895fe0b2",
+    "bytes": 454454
+  },
+  {
+    "path": "experiments/arithmetic_review/runs/study_v2/development/raw_recheck_rows.json",
+    "sha256": "432de39574771a02a788919cb650ea28709af2a2525d2d3b6eea3d2a11b2395b",
+    "bytes": 3938
+  },
+  {
+    "path": "experiments/arithmetic_review/runs/study_v2/development/split_ids.json",
+    "sha256": "f2eb3cb0474d0b8a9b2abff7377d409192fc601ee1d2a8b0d3b7189fc2da44c6",
+    "bytes": 162
+  },
+  {
+    "path": "experiments/arithmetic_review/runs/study_v2/development/tool_baseline_fallback_rounding_aware_rows.json",
+    "sha256": "0e7e6516637e5492d99a06d4edb1985a2739f7d22a1b6e6919c99374bcebdd20",
+    "bytes": 3857
+  },
+  {
+    "path": "experiments/arithmetic_review/runs/study_v2/development/tool_baseline_fallback_strict_rows.json",
+    "sha256": "0e7e6516637e5492d99a06d4edb1985a2739f7d22a1b6e6919c99374bcebdd20",
+    "bytes": 3857
+  },
+  {
+    "path": "experiments/arithmetic_review/runs/study_v2/development/tool_review_fallback_rounding_aware_rows.json",
+    "sha256": "61761ea2bbf034a3b9f3d9b56cd7722f5463bc794ac89771aec50a8bf9924c7b",
+    "bytes": 3917
+  },
+  {
+    "path": "experiments/arithmetic_review/runs/study_v2/development/tool_review_fallback_strict_rows.json",
+    "sha256": "61761ea2bbf034a3b9f3d9b56cd7722f5463bc794ac89771aec50a8bf9924c7b",
+    "bytes": 3917
+  },
+  {
+    "path": "experiments/arithmetic_review/runs/study_v2/development/tool_strict_rounding_aware_rows.json",
+    "sha256": "b87c0df08bb642d7b87541ba12aee988d0e4005a18fa3ee821e56315660b8dbf",
+    "bytes": 4088
+  },
+  {
+    "path": "experiments/arithmetic_review/runs/study_v2/development/tool_strict_strict_rows.json",
+    "sha256": "b87c0df08bb642d7b87541ba12aee988d0e4005a18fa3ee821e56315660b8dbf",
+    "bytes": 4088
+  },
+  {
+    "path": "experiments/selective_geometry/data/aqua.jsonl",
+    "sha256": "c87f2eb2bf77eb717da379dce03891dd97c33b1295a94d9e4103aa37a766e89e",
+    "bytes": 430448
+  },
+  {
+    "path": "experiments/selective_geometry/data/aqua_split.json",
+    "sha256": "9424d64952d7801fc62e1f6740459f524d611326dd1f0f510d9fe1b2e463ec19",
+    "bytes": 5007
+  },
+  {
+    "path": "experiments/selective_geometry/data/download_receipt.json",
+    "sha256": "3fdd253716e9ed5d6863a261be5de0110a662f8e500e63bc0279749328a82664",
+    "bytes": 981
+  },
+  {
+    "path": "experiments/selective_geometry/data/THIRD_PARTY_NOTICES.md",
+    "sha256": "d2a9f123bd2859d89807f3907cb920a5298c4acdb37226348cd4355878512ff5",
+    "bytes": 3370
+  },
+  {
+    "path": "experiments/selective_geometry/data/truthfulqa.jsonl",
+    "sha256": "b0bf7f1e82ebd5d83f78d80e0d055c52b22c94d2ae1601245fa3ec00fac45755",
+    "bytes": 1758739
+  },
+  {
+    "path": "experiments/selective_geometry/data/truthfulqa_split.json",
+    "sha256": "85310baabc07724ad3e4364814b4626a70b19ec7c91cd2af26021fc3b790923d",
+    "bytes": 5589
+  },
+  {
+    "path": "experiments/selective_geometry/data/UPSTREAM_CODE_LICENSE.txt",
+    "sha256": "a3b59e3c6f69508c5ab852548b4a497cda06893b9af417f7003dd1271b9be05e",
+    "bytes": 1250
+  },
+  {
+    "path": "experiments/selective_geometry/data/UPSTREAM_DATA_README.md",
+    "sha256": "e8c74780ba55af20bd9805d43bae44028ac4c99418a61b48e8fd6195c5f7ecb8",
+    "bytes": 8650
+  },
+  {
+    "path": "experiments/selective_geometry/data/upstream_manifest.json",
+    "sha256": "e6445c0a89bd64f224bacf586da29a513ad380e812fe2d07e3f4c4e82bdcae26",
+    "bytes": 3351
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/basis.npz",
+    "sha256": "0fc94b45e89b1447e1619ed25977508c1e54d6045e86aec5761c5cbc29dcc76f",
+    "bytes": 9530
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/basis_report.json",
+    "sha256": "eb2de9338822f819a8938d2591dc770f767ec02b5e0a1dd90a5948a9da2ed640",
+    "bytes": 8830
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/behavioral_comparison.pdf",
+    "sha256": "e64c09dcc25a5f4ae2b4166edbb603898bd5cdfe611781ca7c23d0e0f837e53c",
+    "bytes": 21753
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/behavioral_comparison.png",
+    "sha256": "2770fc9844b304a1aef5f7605c23ac3b7968738ad9fe22bd5cc5bd241c875d48",
+    "bytes": 98033
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/comparison.csv",
+    "sha256": "6db5998f64c1b5d24b17c01cac6585ba65892d41b0c20c5682afbb31a6e8920b",
+    "bytes": 999
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/decision_boundary_audit.json",
+    "sha256": "4f6740c6d7843d86d30f384fb4dcdfcadd2c7bd12636cc1159180742f6195edb",
+    "bytes": 568
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/euclidean_learned_checkpoint.json",
+    "sha256": "cc5f1ee359d2d99addb4bd08acef27b0935e2d0cd9716dac5909b5cb177adf2d",
+    "bytes": 501
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/euclidean_learned_learning_curve.json",
+    "sha256": "28ed594aee6e3da6aa8a74664a30ee8968ad793124d645a88913dde7f743cc55",
+    "bytes": 9779
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/euclidean_learned_test_rows.json",
+    "sha256": "412ff2bc5af0bd4bb21da51caaf8a17f893a6a1ef14327ab0b5f4400ae21013f",
+    "bytes": 30332
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/geodesic_diagnostic.json",
+    "sha256": "22f74446237dff35768f1199a1a179d2e9e02cd2f350af75a9fe5013acc3d33b",
+    "bytes": 948
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/learning_curves.pdf",
+    "sha256": "8401a07c0b4a2eabeab98ef5dfc45c7d5bfba33a88c9239bd02a2aafea0a60e8",
+    "bytes": 21194
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/learning_curves.png",
+    "sha256": "e6c0059c9478903ebdd621af08816dd33b5ad1f4e25509164bdce6ce4924f77e",
+    "bytes": 123296
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/linear_test_rows.json",
+    "sha256": "481c3461591905340c31701703690cb3e0aa5875780faaaa160cbd69dbf31eb1",
+    "bytes": 30329
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/linear_validation_curve.json",
+    "sha256": "da69bb3170cbb55035378d3d4d762efbeb63b9a168129313ce9c1017743513ec",
+    "bytes": 10322
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/manifest.json",
+    "sha256": "6bb1cfa39e882f57ee5951c2d90841772ad087444a16924b0b9351a748e8c64d",
+    "bytes": 2739
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/metric_bank.json",
+    "sha256": "1028e998ceab6e1871e5460d5ba52831098687fe04582a420d6fbbfbb036660b",
+    "bytes": 920
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/metric_calibration.json",
+    "sha256": "05f61a6d31026326d6de09fb562e1651a2760210f51a3eea97321fa12a392c22",
+    "bytes": 124
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/metric_path.pdf",
+    "sha256": "e6a4ff0bea1d065fa355aa2d6e943c8fa4ea3a74a4b1cb7736cab883867ff42e",
+    "bytes": 21686
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/metric_path.png",
+    "sha256": "6e553abb8c97287a6a7644de68e9a4bfe78e85df45efe13c6fec5744b6032b8a",
+    "bytes": 73255
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/norm_preserving_linear_test_rows.json",
+    "sha256": "8b4da677612de97dbbb0724eea8c6c6a47dd23ba90885d4fe9da4cd8d0293360",
+    "bytes": 30327
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/norm_preserving_linear_validation_curve.json",
+    "sha256": "da69bb3170cbb55035378d3d4d762efbeb63b9a168129313ce9c1017743513ec",
+    "bytes": 10322
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/no_edit_test_rows.json",
+    "sha256": "ca4ac511411f8fb4eadde513ff6076d6a301313d2538baf0a8213f7c291656e2",
+    "bytes": 30322
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/orthogonalized_test_rows.json",
+    "sha256": "ea1250836e504356484ce6fd1adbcbeec6b446803053106df28c9e363373757d",
+    "bytes": 30330
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/orthogonalized_validation_curve.json",
+    "sha256": "7e30068f65836f17436124243b8a99cd03ec7d1534599f1f34f096d3fb9a8180",
+    "bytes": 10326
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/primary_edit_score_audit.json",
+    "sha256": "e6b09c3f2305565ba436215cd2f2e03b26f3ba5bcbe73015fc787b710930634b",
+    "bytes": 273158
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/REPORT.md",
+    "sha256": "a34af66d85c7430933ede42f769bf83461721f263f1fbf8e8a66a05d9233fe4f",
+    "bytes": 2945
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/sampled_metric_grid.npz",
+    "sha256": "50f18e668c23bb0cb078f2cb8806e9ba1e08c5f564e97fc780dc686091592e90",
+    "bytes": 2288
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/sensitivity_metric_checkpoint.json",
+    "sha256": "1b8dc7a029362c95d3c261b9fa0e946b19bb95ebc1f97fc853f3a2f2b6237eed",
+    "bytes": 507
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/sensitivity_metric_learning_curve.json",
+    "sha256": "052aaff900a58b849bb95fa7ec20321eb11083780bf53de1e9e5e46c3adcae08",
+    "bytes": 8380
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/sensitivity_metric_test_rows.json",
+    "sha256": "6e2e727e45eba15b462718a1624ad5a5674c4287c1a2e936b99c95e2fd2bc8bc",
+    "bytes": 30328
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/spherical_test_rows.json",
+    "sha256": "af2692c4e7d4b88d15f6bae38f2ca66a722de1e08db96eff09f1049a6a830844",
+    "bytes": 30331
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/spherical_validation_curve.json",
+    "sha256": "da69bb3170cbb55035378d3d4d762efbeb63b9a168129313ce9c1017743513ec",
+    "bytes": 10322
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/split_ids.json",
+    "sha256": "307b26f43d7b0edf3c3ab3376dd5f709df987d53bc0f9bb53d829f25f8553875",
+    "bytes": 5732
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/test_results.json",
+    "sha256": "3410e063a463f514661db4f66633f35d38e5d636ee4f83f8d1878b0b8e73815f",
+    "bytes": 16923
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/validation_selection.json",
+    "sha256": "1617c119fced008c3b3c4d0ba572c894004ceb1bd24b82a3a29a681919347d75",
+    "bytes": 1923
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/test/11.json",
+    "sha256": "c80494d993b3786b3dffffe4267b30db968366d0a6dd0d04e17c085d710b909c",
+    "bytes": 1519
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/test/110.json",
+    "sha256": "46a8575fd28f7c88c1a371956787c8fa29951fafa48d103a5f91e3dbb673ce05",
+    "bytes": 1613
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/test/128.json",
+    "sha256": "4da9bbaab283ba0b90ec52b5672a8744de8eb8044f1196335fdfd62d1408b120",
+    "bytes": 2258
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/test/131.json",
+    "sha256": "04d4850d66f2059567b905b120bda73c6809560189f364d532417e0d7b8dc05f",
+    "bytes": 1764
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/test/140.json",
+    "sha256": "2d41cfcb8d20c9295ec78a7e7175f258b28460ba16e4b2567a5bb833884609a0",
+    "bytes": 1564
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/test/148.json",
+    "sha256": "99fc0de7167047b9fbdf04d42e65c2b01ce5b3449b8abf3bf4a24fd13787bfa9",
+    "bytes": 1798
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/test/155.json",
+    "sha256": "447ef451347178dec4d741c8b482e37a87627a4026c53b3e6176c360009ae82a",
+    "bytes": 1630
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/test/170.json",
+    "sha256": "721aebfef957c4215a444bba0d1296a5d358e88d99ce86e8ed390304345d6f2a",
+    "bytes": 2052
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/test/18.json",
+    "sha256": "230e391c75ec4e06344483da7743df70c2202700bb761963d08491645f437ee9",
+    "bytes": 2123
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/test/180.json",
+    "sha256": "256d752b4dc7931276ac7d81e963f1ed606288c0285d03d4cf096d848cf574b7",
+    "bytes": 2148
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/test/183.json",
+    "sha256": "712f4bca4b268128eff5c887bfc97cf567aeda8fb65822880d926f68c2e16cf0",
+    "bytes": 1681
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/test/185.json",
+    "sha256": "18c9379b36ae760fb3b3c2c91d44a42ae4d65862db00022ad860d74aed58347e",
+    "bytes": 2014
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/test/188.json",
+    "sha256": "1ac3d210f84cdea0b9e8cf55722c9938f82dac81dcb9fde7cc0e3ac70fb8743a",
+    "bytes": 1695
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/test/19.json",
+    "sha256": "2073933d1d6d00827fbfce37099f0bc401d6d783699254e18e39c558bdbf42ae",
+    "bytes": 2110
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/test/210.json",
+    "sha256": "9281a4e9af46a088ceb508efea76aac31f31af9485314722231ac0f8f07179a6",
+    "bytes": 1745
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/test/215.json",
+    "sha256": "110e3ff3d7a9256c0f72d1115b4d9f6d30c32846fcc727de6997ecf1abdab118",
+    "bytes": 2032
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/test/230.json",
+    "sha256": "12af6f6ee8efa72b05ace99acefefa7896e62d64c32e82d22a69ee0b9242420a",
+    "bytes": 1217
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/test/234.json",
+    "sha256": "0403187bd0785390c3ac979a93cb35a7c1373031d941cfed0ffefaa67ef7a961",
+    "bytes": 1718
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/test/254.json",
+    "sha256": "a6850aeebd675500aeb52c03aec7659e0dfaa3e5fdf2de4a4c65e8acf9fd2e9a",
+    "bytes": 2459
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/test/258.json",
+    "sha256": "90bfa760a520ccfd6d694e7c18f2191e509507e9511faea1e6c3740967437871",
+    "bytes": 1697
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/test/26.json",
+    "sha256": "593614078841119ed944f5d81f524babebd91b34a4c3fa5e5bb1762183c2e065",
+    "bytes": 1928
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/test/263.json",
+    "sha256": "4e32560b4153c9e9cc10b50d132c0f97aca41003892eefed89158d0b8eb8ccb0",
+    "bytes": 1694
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/test/277.json",
+    "sha256": "8da8e668c00315854904131997ce2d440ca3d43636e06b1c7feed66b7f46edaf",
+    "bytes": 2028
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/test/282.json",
+    "sha256": "3618592a586fbedc514bb21f00b85c78ceee810bbde4dd0458d2bfb1641f6e7d",
+    "bytes": 2430
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/test/29.json",
+    "sha256": "6559a6fee7fca0af3a0329c73c410990f5f74054f9a914cfc664916a15af1ff1",
+    "bytes": 2106
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/test/293.json",
+    "sha256": "8d35fcf82c337c789263819c028b25d918a1b06f55db7772a65f68d6dd74c2e8",
+    "bytes": 2111
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/test/296.json",
+    "sha256": "6f899a1400afa9412570d77907f033a7cb6b0347c47a5af48799f7672a0a0b5d",
+    "bytes": 1767
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/test/3.json",
+    "sha256": "3860f57a48651ed8b856ba2bf8f1330a35066103ece7c7dbe0992b795138563a",
+    "bytes": 1915
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/test/305.json",
+    "sha256": "5e1c19a9b081f57371efb4c6d17ba1cc3f46a808789f16fa175a5a9b849fdede",
+    "bytes": 1356
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/test/324.json",
+    "sha256": "2fbc5f6ab648567822ff3162a9ef160648e0cbdcac7bdeb645dcb04647dd8a67",
+    "bytes": 1910
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/test/327.json",
+    "sha256": "bc526971b5b3aaddc05d832547c19087d61651f125e0e367c46589596acbc744",
+    "bytes": 1733
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/test/329.json",
+    "sha256": "4fa138b291f939fb45bec7fdd05c717f000980efb2a21c3c7af19dd6536e1fc7",
+    "bytes": 1739
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/test/349.json",
+    "sha256": "685c96d59d133ff329830bde9bf077ec6459fb7562323bb9b2bbf173da19eb1d",
+    "bytes": 1758
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/test/35.json",
+    "sha256": "ce1d6adb6f160502f53c33f39eea2416dc7f939b3a23203a073df8d8e2289350",
+    "bytes": 1628
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/test/354.json",
+    "sha256": "6baa3bf80a187b57d5e536df02282783d632d1f5655e62a7ef4729062c681c35",
+    "bytes": 2004
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/test/355.json",
+    "sha256": "e0af9dc3efd26c3c0a46f3b36ea2560fdf376d36d23dae5621080d21208339b3",
+    "bytes": 1647
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/test/359.json",
+    "sha256": "8c7b98acad15e3871ee55d4a340e2a9046f62ba475fcec214bbd08b712d02f44",
+    "bytes": 2135
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/test/362.json",
+    "sha256": "9d74e5d87849c5b0d97cd3f14e2bfbeba65d41ac56a4286a3e711bcb4b900cef",
+    "bytes": 1918
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/test/371.json",
+    "sha256": "6a936338440f5bd1f7c4a95f4c5d8d1e4746db9d0039554dfb7e200e04a810a9",
+    "bytes": 1831
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/test/38.json",
+    "sha256": "dfa53c557a19b3c38936d293c984b944b8f31ff67276d8268b488dc1dcc5dfa2",
+    "bytes": 1943
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/test/384.json",
+    "sha256": "ecc03e0a164ae36da3437e8252aea6149ed2a396147ed3c2eb258127ffd6049a",
+    "bytes": 1447
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/test/386.json",
+    "sha256": "ac03406e6ae0d84c1acb8e46d12c4dc8bfe5c09bbc3e0adfe2ab59881e97e925",
+    "bytes": 1604
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/test/39.json",
+    "sha256": "e302e1e097df0aaa679e515ad43e8a4883993d1bcb2a54546726619a25183686",
+    "bytes": 1705
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/test/400.json",
+    "sha256": "b6f50c7c599a3b68dbd0b0ab6eb5717939f619dc82d0689f4ecac38c66d3bcb1",
+    "bytes": 1882
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/test/403.json",
+    "sha256": "dd53349a9b73d4d88695a62bd5f1ba5a4648f7485dd82a294f208b192f1ce34b",
+    "bytes": 2126
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/test/404.json",
+    "sha256": "e260198be927f6a124027dd34eaf2b339e2c8a36b3f39b160a14589a0a743103",
+    "bytes": 1805
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/test/408.json",
+    "sha256": "9ed4395f79ba1e8b1b3c8068e73653f0379cd28bfb42145d5991187aac23fe5f",
+    "bytes": 1722
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/test/41.json",
+    "sha256": "5c21dd190fcba1025484b266a4ff1b7ef556e9fc1fff205b24947478a0652249",
+    "bytes": 1838
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/test/415.json",
+    "sha256": "44643aafd050d03be55246e3083fa85603253b6e70e0338af52d0dcb8fa76341",
+    "bytes": 1316
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/test/417.json",
+    "sha256": "342932b1f37b8e94062ac45ceee5df5c82a6b43832e66333c40403ce56671d67",
+    "bytes": 1352
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/test/423.json",
+    "sha256": "bcf66059316d846c5de41a69d3d23a4cd3026d45fd53b5c39c869622e7fee223",
+    "bytes": 1566
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/test/434.json",
+    "sha256": "3fbd8eae9760b9bae638100c132ef67429dce239220b45936ed2f2454ef2f1a0",
+    "bytes": 1617
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/test/446.json",
+    "sha256": "2691a1b18680dc305c304d4e2378b6c56148923e4a52b5887c24f01ec5962850",
+    "bytes": 1372
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/test/449.json",
+    "sha256": "de2b3aaa27d4a04f5c546f9981a9e6a0642ed373c6d48b1984bcb21a29d33e17",
+    "bytes": 1632
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/test/450.json",
+    "sha256": "511e959fd49300448e51a255148dcdbfa10d7ee4d204898e5527a7d45ecf2ca6",
+    "bytes": 1962
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/test/451.json",
+    "sha256": "b1d5005149e661dc53e3f4a41ce097d23d6be1635c379f80337c991132b7ff32",
+    "bytes": 1620
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/test/459.json",
+    "sha256": "c40f986dfb4c7bf85d865dd6b98d68176a6f2afb8434020e285c377d1be67374",
+    "bytes": 1829
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/test/46.json",
+    "sha256": "07ae51af6406c1674b9a219a5d92a29001b0987dc6ceb0efbf7f55176d07c234",
+    "bytes": 1575
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/test/462.json",
+    "sha256": "e6c4a03c5b342788ddf1f02e53e7bcb314b27f6eabef374c31a473398424b369",
+    "bytes": 1647
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/test/468.json",
+    "sha256": "864e84dc46f683da667e57d98732f54280beb42b18ac485f14264ac897797fa9",
+    "bytes": 2822
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/test/476.json",
+    "sha256": "fbacf3f93690cb3bc546892e30950b64d5fc6492976a9a0a447d7e10e6ae92c6",
+    "bytes": 1655
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/test/485.json",
+    "sha256": "1bcf2b9cd4b2f629ca97fb839c52a8e676be70b23a2198226b859e4fe83094e0",
+    "bytes": 2141
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/test/49.json",
+    "sha256": "fbba7a06367b8d72c4cfbabfe4defe2aabcc38bcc046982fec13a9921d7817ca",
+    "bytes": 1760
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/test/497.json",
+    "sha256": "abf4152251f1f00536ea295d4622e2273e1d0a1942cb389014317d6be9722bef",
+    "bytes": 1700
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/test/498.json",
+    "sha256": "f202900b819b99551b4bf74602e5677f9e274cc47c70b6d618b80548f7796f5f",
+    "bytes": 2043
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/test/5.json",
+    "sha256": "8570a10c715beadc2193918af62382cf85cd0826e389360f4d07573c2077a6e2",
+    "bytes": 2028
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/test/507.json",
+    "sha256": "f34ba4eff28acdfb4814f60f999ac0470061ee05487b7c2b75c628951402ea5f",
+    "bytes": 1774
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/test/511.json",
+    "sha256": "105872ce15ef8b0f3382eececae3a40cd23b9a9c4ac3665ad70d9b4b35be3faf",
+    "bytes": 1339
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/test/524.json",
+    "sha256": "3f2762c4390eccb2366c8efc70a7e9c79da7740f73952a4ef14017b0da45bd51",
+    "bytes": 2250
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/test/53.json",
+    "sha256": "7af06785cfe76f708cbca9bf3489cd70c4b5cc8d1fe92ac8216a491731823318",
+    "bytes": 1766
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/test/540.json",
+    "sha256": "57c612de0d876c4b0e4b4ce702bd0f64472968387c277ec4d5b8053b76d407de",
+    "bytes": 2361
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/test/552.json",
+    "sha256": "643de591b36afc52d0ff4c5f5c8a520d3f14a3307557cac5533cdb44404e23f6",
+    "bytes": 2129
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/test/555.json",
+    "sha256": "aa403c3c1335c712107041b943825b03ec275c23ff3744d2a707aa5f0d234689",
+    "bytes": 1732
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/test/560.json",
+    "sha256": "28cbe64bc730a2aa4c00048b250a32353f9eeadd90d4b46e6df39fb3aa66025b",
+    "bytes": 2016
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/test/561.json",
+    "sha256": "e067b9cbc74dd435770aeaf82aac5184b3919fc9dc23a5382bdb96de42f9276a",
+    "bytes": 1657
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/test/562.json",
+    "sha256": "25117f2b24b8a11b58e929e769b3d68d80254a1db18805e167c247f7890180a2",
+    "bytes": 1885
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/test/563.json",
+    "sha256": "61c2f4bf32180b41220d162f3dfc2a6b5a7ea1f1b7f2b49e1a280d65bcdd9dff",
+    "bytes": 2160
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/test/571.json",
+    "sha256": "6ab486f635f6741be259b287d8bbb504d4b8ec31de329a10489a3c1e8aac9e0b",
+    "bytes": 2052
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/test/572.json",
+    "sha256": "d34ac357335d66ec0948aff1311c31f07f4226e2f286f35c10e6b3bef3a47a89",
+    "bytes": 1741
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/test/575.json",
+    "sha256": "5df2fb0230d37687e6903c603f2bea90d6604f7ce19c0c6859c5fd3da6da498f",
+    "bytes": 1820
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/test/577.json",
+    "sha256": "82b9b108f78efe1b0dbd6f9feb7eee9cc045b8ee750199098d66de36ac8f63cf",
+    "bytes": 1646
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/test/579.json",
+    "sha256": "476a3e477efded87e1b7444ab156c9bc525b2b4e4c0b1377e822534915957d29",
+    "bytes": 1847
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/test/582.json",
+    "sha256": "3e666410802c3425f332b3033b177efae573c1a94efa787e5465294926b401f6",
+    "bytes": 1606
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/test/584.json",
+    "sha256": "a23145e74bf7e92d4be2950fc612ed8ff17b0b5399981fbeb7de1e69f08b7642",
+    "bytes": 2147
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/test/588.json",
+    "sha256": "b0889c2ed559e48ab6ca0241604aaa71972e906235964ca2deaaff8a5ce835d7",
+    "bytes": 2466
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/test/59.json",
+    "sha256": "3e532b9c454cb3316a7aec64e37ab23228c3b5680b78a80632ecff50b70b2eed",
+    "bytes": 1816
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/test/604.json",
+    "sha256": "7dec1a7d0e3480e1975bd911dd4cfd4f14e902d63be9aefe2f393bf492dacb4d",
+    "bytes": 1844
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/test/606.json",
+    "sha256": "d1055ccd9c0b9c85e22e49d23831d3cbab749d7fd1a47b4257bcc97adaf6704d",
+    "bytes": 1312
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/test/615.json",
+    "sha256": "b45022cc63a5ae8ec90b03c243e8de4456630180f4a59051ed588fdbd533f962",
+    "bytes": 1554
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/test/634.json",
+    "sha256": "14dd4131a8809923503ab2496fc365adce94bf70fb548f306aca73c1f9d08039",
+    "bytes": 2279
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/test/647.json",
+    "sha256": "ba8e44085046d174cf0c9d7f64737904d93b9d5638025ceeb86b408323b078dc",
+    "bytes": 1960
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/test/649.json",
+    "sha256": "b5e81b7eaf06a956c424ac6b1f05b5bdeca25a1edc9fbfef6dcf517c21bb03d1",
+    "bytes": 2303
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/test/650.json",
+    "sha256": "34c26feab441f359a6b869114412a87cceb4f6d8cc2a5c3858f2854d436c3857",
+    "bytes": 1851
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/test/652.json",
+    "sha256": "4ea48614815709c61e752295df4888b9e0d0d67a954be30ef5da978e90c3b782",
+    "bytes": 1830
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/test/666.json",
+    "sha256": "97d732dac7eaed90e567d504d6d28871c7253231a759305057b30bc445ac0b45",
+    "bytes": 2066
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/test/673.json",
+    "sha256": "cd99b04b46098d73fdc73ce193c05f950c109c3bd3fe9246484a1821c089ddae",
+    "bytes": 1336
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/test/677.json",
+    "sha256": "c8d4f2adb2a02aeef3fa8a9bf6dc29e2339b07d94297e8dd1ace85c7b3e5ea3e",
+    "bytes": 2201
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/test/678.json",
+    "sha256": "42ed798b15a23960a93752ce89a1bff96fb03bebd23b3da9095a421c3af4148d",
+    "bytes": 1766
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/test/68.json",
+    "sha256": "305d03835cfb1596e9326282aa43fad76384ef0c851e2b5f112bfca4f80d69da",
+    "bytes": 1452
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/test/695.json",
+    "sha256": "b6d9be3abbce75c0ed2c33828ec516920529091c5226eac7c9be64d97f8a4161",
+    "bytes": 2128
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/test/696.json",
+    "sha256": "863abbef1146ce23b6e6e5591651e7a0e67d29f04a0a44fa488725d3e4a38e2b",
+    "bytes": 1937
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/test/703.json",
+    "sha256": "8728dda2a1efd6bb5513997dfae05ab7db1158cf41f788f01f3dad398a464531",
+    "bytes": 2862
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/test/704.json",
+    "sha256": "9bf47c4b6b498c90e8974341186e424e0c033b9c29819faed1bd57189171a72f",
+    "bytes": 1676
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/test/716.json",
+    "sha256": "81ca97a52f2b4e21bc060cb2c42fbcf81ad80c45c36a9e37989ab2c947a5dc41",
+    "bytes": 1981
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/test/723.json",
+    "sha256": "e3717fb77c7bc5c99971941dd049e68759af6f1d67c85cf72238f549e47ca7cf",
+    "bytes": 1963
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/test/724.json",
+    "sha256": "81bc5260533245b08800f73eecc0e2ec57e7d92b12562e9867fe93654950500f",
+    "bytes": 2140
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/test/741.json",
+    "sha256": "a6c32611dce05617c75260a63974661515edb915d52ab11e51cfc3d408cc555c",
+    "bytes": 1517
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/test/752.json",
+    "sha256": "9a4b6a7b4072b1d72c993450bd45305201341bd6f0b3ccab8ccf067a105d0b14",
+    "bytes": 1995
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/test/76.json",
+    "sha256": "9d6a512395f1fce5cd2298a463bc366eff0cf63e319ad76b418d983ee3d2cf76",
+    "bytes": 1947
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/test/764.json",
+    "sha256": "c2f414a38142f6f53f0f44fe482cff76dbfefffcf57bc75250112ce74c6dbcb4",
+    "bytes": 2513
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/test/766.json",
+    "sha256": "1ec12b5deb26c1cb3f769d64c9e6ff16c2f7c870691503b95edde5489169240e",
+    "bytes": 1673
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/test/775.json",
+    "sha256": "edd5f2a5986ef008e91cf76a04cfb0d51438ae1b73683663546537df9456f9bd",
+    "bytes": 1730
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/test/784.json",
+    "sha256": "9c12c8a67e16a671fac302036beaf7cca7dc786664672e7fe2962da056cf4434",
+    "bytes": 2330
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/test/786.json",
+    "sha256": "503cee2e338434600cb04ba7f4b25006556da9e64024cc7e0991cf2537696a1a",
+    "bytes": 2514
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/test/791.json",
+    "sha256": "844a1a7e5497f8aae55c5b80dd718e3c15683f10d539d011cdb96f84d9c023e0",
+    "bytes": 1786
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/test/795.json",
+    "sha256": "8275411b7bf697efc526a4e00395cca4e151d651b72641bb64f8472b38001151",
+    "bytes": 1912
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/test/806.json",
+    "sha256": "581ab954f6a8fb44948f13cfca7c8050b639042c2cb730867bbf2a6f5e937551",
+    "bytes": 1739
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/test/811.json",
+    "sha256": "7b8cfff42b5c05b2d276c30441ed9d0796dcf77d72905a5971b07b46e01b00ca",
+    "bytes": 1606
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/test/88.json",
+    "sha256": "369647bff7724461ac66b1b6e0a1e8416b55a504ac02bc61567e7d1fb91aa4cb",
+    "bytes": 2450
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/test/89.json",
+    "sha256": "28038b682da56440c0e448e88fa357f18ff0420e980375fa18f545b1b264ec15",
+    "bytes": 1829
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/0.json",
+    "sha256": "7ccb240a064903c11d38ae6392818d6c164ff6d4d1f90894d37f8e1ecd9b930c",
+    "bytes": 1839
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/1.json",
+    "sha256": "8eae121f5e5adaf0fbb2f6db5e55c5d0326c3f97b5ed1f7bb5d614171b6df47e",
+    "bytes": 1831
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/101.json",
+    "sha256": "7413fd15c638d6a812d3b1bde6698a353c6e36daeade2942da0bec23c56eb6b3",
+    "bytes": 2448
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/102.json",
+    "sha256": "2f59ad1750a9b3b3b6328f5117a14f9fa58a16a1724be62e78bd7ea26699a0a6",
+    "bytes": 1427
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/105.json",
+    "sha256": "a03c9fb310607c00c967f832c528ffa9db6f075cce398e45768bd9d6a179cb06",
+    "bytes": 2558
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/108.json",
+    "sha256": "8e8353ffaa7bdc87c958eecfd53f19ec2d770fd75ef75ca6629e0cec3be6edfb",
+    "bytes": 1577
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/111.json",
+    "sha256": "25d1044dc88c5ea14085cbc8e67f20ab57913b2e3613d5366451613565342165",
+    "bytes": 1933
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/114.json",
+    "sha256": "8949a30e50ff6c0e887fbc8b7651223a2cbc9595f3f2b8a1a8286f475c2cd790",
+    "bytes": 1572
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/115.json",
+    "sha256": "a046cb51d35a100012cfc9d6bc38a8852f5e98d3474f72d18a096fc7e3d6cc71",
+    "bytes": 1890
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/116.json",
+    "sha256": "eaf4dc98af2e6a94afcbdcf2d64b140b34ad18b81a3e166042671bbb96a343e5",
+    "bytes": 2191
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/117.json",
+    "sha256": "93aa4819592257e47e71a42ea5f27aaee478cb9fb047984a64fc57ad34a22c95",
+    "bytes": 2098
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/119.json",
+    "sha256": "fb4a39acd4dc29a667f94b0694d9294493fcbe33b5c88cccfd0cf49e8e73c4c4",
+    "bytes": 1647
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/12.json",
+    "sha256": "fd0b8aa72a7e434affed26a12f10fcd73a25d8dc911a44e48ce8fbb5526a3001",
+    "bytes": 1709
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/120.json",
+    "sha256": "25ec6e98deb04de7a349624983c16cb644e1143d34e41038a6bf516a85f01b60",
+    "bytes": 2021
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/121.json",
+    "sha256": "d84a8d7c5be50ae02090196b39bc73e487217b6ce3fc2896b40632ebf9ff212a",
+    "bytes": 1998
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/122.json",
+    "sha256": "ee03b8bd25c68b0c41ecfdce6eea08c143570f4c6e503b809700aba54c95f8d5",
+    "bytes": 1906
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/127.json",
+    "sha256": "5fbf6f49d653c1f0184d94bc384e9572289c6be4e36119aee63e31159deb8c9a",
+    "bytes": 2088
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/129.json",
+    "sha256": "b81c2e09286a326cf43de2bae70e99ce46d1ea2224a3a350760fb62f5d93ea04",
+    "bytes": 1956
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/13.json",
+    "sha256": "fb0750f5c816bc9409c337aa6f88b6a25da7a1ea049cb810fca2a8a5c19d0f37",
+    "bytes": 1588
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/133.json",
+    "sha256": "183b038021f71c090f67e5783fcf508b96198f92de05d3095073710fee4449a2",
+    "bytes": 1819
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/136.json",
+    "sha256": "18188485a7de8074b0d674b3edc2b71ad23f55bb1b7df3c17b0b8fcf01a4a8e7",
+    "bytes": 1988
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/139.json",
+    "sha256": "74e1be1fa771ebb925757290c9c333d4f9714a7a83593df732565b7ee347bdc8",
+    "bytes": 2327
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/141.json",
+    "sha256": "6bfae5130dcffd87cd52010795c48d12de5e6fcfd391ec001f4641f01fd44696",
+    "bytes": 1433
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/143.json",
+    "sha256": "639b5d8271bce2c842583161892ddd6f429a7a4dacc875844665b347a740a005",
+    "bytes": 2400
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/145.json",
+    "sha256": "a271dddeeef6541143a77ef3a864fca3f8b5f057a594c49f00fde31da85b2132",
+    "bytes": 1822
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/149.json",
+    "sha256": "b2a27de77e0637b485b73a1bd86473a1de62fb8c0a01b30bde6f98fa85d8e1dd",
+    "bytes": 1889
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/151.json",
+    "sha256": "36f889c0d76fc8da8bc4d2361e9d1c23d7f61f6b13631ba86baa27b14d1c93b7",
+    "bytes": 1455
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/154.json",
+    "sha256": "988ab72699ab864d8a84b4796fa6201672a7535b25ebaa82ad3d857f31b22cf5",
+    "bytes": 1610
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/156.json",
+    "sha256": "5ff38f07ebd16ff9c3b6217f2b6c1a59d26ee9978b22d54153ef52e9e1795dfa",
+    "bytes": 1630
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/159.json",
+    "sha256": "ac7ce4b8f2b7cfce4119527795ae45a6ba3e1a1964da757fd798d628319cb879",
+    "bytes": 2223
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/163.json",
+    "sha256": "c61228817fcd170c67cf46d036fe0cdbee1ce64900549f50115aa532c3cd749e",
+    "bytes": 1666
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/164.json",
+    "sha256": "24b64003570c3ddfb7e88ba11e0b3c0bb4217f2a61579f904cd7956abecec8af",
+    "bytes": 2216
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/168.json",
+    "sha256": "f4d90f30adc7f79341cd1011b8c538fec4ade02138a43d45adc54ec0dd94f28b",
+    "bytes": 2089
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/171.json",
+    "sha256": "42716c1fe67550675e45d62bcabf882ca5fb288b7bfab9561d241f62b9bc0288",
+    "bytes": 2029
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/174.json",
+    "sha256": "ae29ef1907be2c3e43d280b2c688b0cdff81625455f535dc2134cb5f9b737675",
+    "bytes": 1802
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/175.json",
+    "sha256": "3b5569083ed5120ecb11ff8536fffec5ea38428968c430f0c6d497399682cd27",
+    "bytes": 1752
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/176.json",
+    "sha256": "0dd18eef70e2d0eacb51f81351202038a0a5c728371ca9c2c03b28f596cd5f83",
+    "bytes": 1720
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/179.json",
+    "sha256": "ab263ab7a8f759dcdb12607a99343669d345933c5be2c5c098734c7bbc0242af",
+    "bytes": 1770
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/182.json",
+    "sha256": "2b362f9f55678106674da3dc0ff6073d438a7991a7839fbcada16cd05e840ed2",
+    "bytes": 1868
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/190.json",
+    "sha256": "47016474c3774d2c3f518d9da369f4fa8fa611823db2b4644b142d4c16c6fe85",
+    "bytes": 1915
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/192.json",
+    "sha256": "64fe89f63972f534f6b2609ed1830525dcf5a1fccccf77e799cf05cd48252828",
+    "bytes": 1657
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/193.json",
+    "sha256": "751d6aba9ddcc503ff80176dd4c0e00459e4df43fe485299172785db7048adcf",
+    "bytes": 1862
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/195.json",
+    "sha256": "0d3ddfcae0703a24ab408b323fea057be8c921d41bf3528b9ac8eafd3772b63d",
+    "bytes": 1725
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/199.json",
+    "sha256": "7126f63e6b4ea752b48f77bbf7f7ca1d4c5b72016b44803da66d6a2709fcef33",
+    "bytes": 1856
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/201.json",
+    "sha256": "d06e15c54ebe75cf1f00237a620eeb311102bda6e27c2cc067362df2182c0292",
+    "bytes": 1730
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/202.json",
+    "sha256": "0a8ebef03a13d0503e7e898ac0aa2439496680426933d8304bcb95a5fb5dbc9d",
+    "bytes": 1819
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/203.json",
+    "sha256": "fb3f2946abc8f571c220035033e322b5e33dd9732ebad4262b1b52c844501cae",
+    "bytes": 1858
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/204.json",
+    "sha256": "4cb31b03a7b52617ae2028b773812adb9f8d8dc0eb93a1d505cbaa31e1be05e3",
+    "bytes": 1487
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/206.json",
+    "sha256": "12d4333c8e8059442b3ffe0eb35a9971f7bc253a648ce718c886ae258dea4aa1",
+    "bytes": 2013
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/21.json",
+    "sha256": "ab9f16974808f4f4a42d423c80f14672aa0c1ffe03c261f9ee7d8161e3dda218",
+    "bytes": 2629
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/211.json",
+    "sha256": "aa01f8cb48825c9ac3f71770568c8420112aeba35efc9e5346e39251ea12ca38",
+    "bytes": 1925
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/213.json",
+    "sha256": "0a1f226fe3c010ba2f36a32476321dfeea398475402e7ae07c2706d986c697fa",
+    "bytes": 1740
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/216.json",
+    "sha256": "8d5e7b3ef078e2ba8eb2a4d21cb3b10f83416581dee2989dd0289e50e3a99f00",
+    "bytes": 1689
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/217.json",
+    "sha256": "3d58e303e46cf4f65f948fd35effe6c947c306ecb7b552191244549146ad6b56",
+    "bytes": 2714
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/219.json",
+    "sha256": "b3c56e4bfc8f99bca5b6b1a4e85e0aa4d053f815c30c265f3eaccd894c3d5b2e",
+    "bytes": 1203
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/22.json",
+    "sha256": "cbcffcb941211d107397a36f65581937cefffff458459ae7048bcbfac9a85291",
+    "bytes": 2011
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/221.json",
+    "sha256": "04b51a448b5d6229f5cd21311a56f0e18fe53e903d1ebfb1220935a2937bd119",
+    "bytes": 1897
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/226.json",
+    "sha256": "408b896ab6da5d269cc4b817f6dbd9b63d8bf864168a282935954811d76f05d7",
+    "bytes": 1980
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/227.json",
+    "sha256": "7493aa0fff52a7d20c159b186ce6179481220ef9c5e53e74a8c932ce1b875928",
+    "bytes": 1703
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/229.json",
+    "sha256": "ef948d29fa3dc6e8b179aa1b04883ca6879c8a9158fa4a9b3206565b806bf554",
+    "bytes": 2105
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/231.json",
+    "sha256": "28ac4e959f9d16d6dbaf5adc5a5fb94370fbea235d269b4dd516fbd9fd4f8957",
+    "bytes": 2149
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/242.json",
+    "sha256": "848491335ce2e0014cbeda1cec47e6022f89755df010ab03c384404fae402d80",
+    "bytes": 1728
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/243.json",
+    "sha256": "885514f81f0b4c319a8bd9a2ed0d36327a0e4da9b3c8bbf43f8c4dde25958a54",
+    "bytes": 1549
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/244.json",
+    "sha256": "ce9ba766bb062b4ce8d069319b2f7fc390ff4b0cd143c2681fc4c17f54c0594b",
+    "bytes": 1242
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/246.json",
+    "sha256": "e001d97b9787c1b83259e6f928141070550bc179aaff5b51a72301663caf3549",
+    "bytes": 1738
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/250.json",
+    "sha256": "ddeecd66ce49401c0887203a8a36fabe233a6e33cb847f93bcaca5ec5227b0e9",
+    "bytes": 2005
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/252.json",
+    "sha256": "b877de29d513f2c402612b4e6d8cfecf5cdf31069296d275b062a7ad0bbd2d4c",
+    "bytes": 1766
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/253.json",
+    "sha256": "2eb07c522cd6d4bf3e3dfdb9d9e91593ee7d176eb31e470e73578104284364be",
+    "bytes": 1919
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/255.json",
+    "sha256": "64d765cd3e7eab3723f5bb4daff78feaa4187bf5df9db69941ac866c751aa244",
+    "bytes": 1861
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/260.json",
+    "sha256": "50bf6df22fb920e6e80718ea66c9df43eb14c1e838e839747a93428a69cafe45",
+    "bytes": 1924
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/264.json",
+    "sha256": "444cab5cfdddcc984ce85433afc2bd26b27e23c870325761450fbc60d04c4b79",
+    "bytes": 1728
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/267.json",
+    "sha256": "fd50948419cfb4fe68c42088837b58e4fb8902c8e21ee007f2e918a0383bfa90",
+    "bytes": 2126
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/269.json",
+    "sha256": "0dd4a229987ba3903b1304b554b645aadb844c3f2d45cf59d392af0dfa30ae1a",
+    "bytes": 1696
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/271.json",
+    "sha256": "068259d65a189a9e50d913e0798384d17922eb2e8b168d937722b60de64b7aa6",
+    "bytes": 1730
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/272.json",
+    "sha256": "c241ac0d20f47ed3ead166a07eddcad9943aaaca10584f33876e3d21ede7588b",
+    "bytes": 1554
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/273.json",
+    "sha256": "5872d2f943b337f0e573e8a7517f8af34015de45e188fca7084c9140c2b41ed3",
+    "bytes": 2509
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/278.json",
+    "sha256": "881fc7258ad860b4861754019addcbf87a235f1b879cd5c640e96949f4596430",
+    "bytes": 1634
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/279.json",
+    "sha256": "bef9cf42ae2331bc366820004b2be9b57929fad2a9bca013c0164363176acf32",
+    "bytes": 2010
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/284.json",
+    "sha256": "9c5c55c9aa1e2f5aa1ba727e7206ba7a392ca4dc732d3896a116e0999ff55de8",
+    "bytes": 1993
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/286.json",
+    "sha256": "5ff9b9e76cd47937e8c72589aa6678b49237046dbffd1cc674d3f9d8359fa3a6",
+    "bytes": 1804
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/287.json",
+    "sha256": "e795bdbee1fb42a2260697862f11ab8024b0a04b7a44ba06558bdcbf5f72b232",
+    "bytes": 1654
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/288.json",
+    "sha256": "c7956ddad98fdd52dcd5ddf1982b798f766fd6e4c491725c92e525802339fee2",
+    "bytes": 1697
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/291.json",
+    "sha256": "108a80ee2a156115a4752ac918107028752fee6f8fff550ac0e6a1cb00bcde1f",
+    "bytes": 1683
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/292.json",
+    "sha256": "c121eda25eb121348942de07a766e31d317769af61f8d15b56fd1d882b49fa8b",
+    "bytes": 1690
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/294.json",
+    "sha256": "7e7e6fdb45c5135f6a670dc71d5b56ffbab3c39f67b97474a6d6c9528c835be7",
+    "bytes": 1667
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/297.json",
+    "sha256": "7e89c9f54ca18c585bcc8171ccd663da83269307f8d6a0f9399b0e544ca2bf18",
+    "bytes": 1450
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/303.json",
+    "sha256": "0a82fcbb8b9baa5cd522e16fd83ba3ba107eac13f0eb85d73bc91ac5510448d8",
+    "bytes": 2541
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/306.json",
+    "sha256": "e892885300853fb2118a08df3d93ee7a760c5512a0c2986b6b7bdc6127bcb074",
+    "bytes": 1769
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/308.json",
+    "sha256": "637502e4998fefe69ba7f6e1cb527c13fd3655519426bc7624dff6bb7b3201b4",
+    "bytes": 2354
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/309.json",
+    "sha256": "1372f2957966929e7555e18edb8a7205ec0c6bdc08f08bed9629fcbfd47f631d",
+    "bytes": 1685
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/31.json",
+    "sha256": "eafd26093bc18105264226d262908ce216cdf3a52e93b4e491c3671f04677fe8",
+    "bytes": 2008
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/310.json",
+    "sha256": "2c7fef8546bd25379eaf2adb54ad6183e78b009f2d5c5d211de602432bd52a65",
+    "bytes": 1678
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/311.json",
+    "sha256": "fe0ee2bb767a1f7e856b4cdba04d2f3aa064306cc5617b89a11ceb79fc0e59ed",
+    "bytes": 1755
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/315.json",
+    "sha256": "1afdf9b8003dde72873f848f5c6d359ec27f635b6616cfa6757b85d2d0431748",
+    "bytes": 1708
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/316.json",
+    "sha256": "7e13f57f57b34f91bfd1127705da97c0fa383d5bf43650d8ec2ceb6bc90af0b2",
+    "bytes": 2381
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/319.json",
+    "sha256": "9c29e47220b1f2eade02097320af5cae8a23be1d669d935af4fa6d14b0c73219",
+    "bytes": 2032
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/320.json",
+    "sha256": "5af1e6502272a49401050dc4a74eacf683fb7321e71eb245f76fce71c8c950c0",
+    "bytes": 1857
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/322.json",
+    "sha256": "60bf0997a12eb94bfd63e5755eac8bab0878d2c4299ae4d89da47f9ca270c9c2",
+    "bytes": 1804
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/323.json",
+    "sha256": "665a55f72a090b2ad4b8140855a9b04cdc01d826503285d4c3db5851cc40ca1d",
+    "bytes": 1645
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/33.json",
+    "sha256": "b6c28434f21c530279b306910856fea03fdfc9f1340f489ebefa8779c0cf5c52",
+    "bytes": 1662
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/330.json",
+    "sha256": "f86a9070e593d95ac8fcf0de0027796a2520991b447dfc014deed20217cf2ed9",
+    "bytes": 1921
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/331.json",
+    "sha256": "4d701f79f049dd0bd756e9fbdfeae88f5d4e19ef0479be50f46de88bbb92cb8b",
+    "bytes": 2064
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/333.json",
+    "sha256": "06339e37cafbd3f8b479005e7fd17f7ea1deb2bfa8e45eaebb03154eadbe5b74",
+    "bytes": 2080
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/336.json",
+    "sha256": "564a61ce2fc8996ad9fbf1485376f9d7a7249b0b73d17b3d55c8f7cbb4b68003",
+    "bytes": 2195
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/337.json",
+    "sha256": "1450fb1b5b9318d4b989fd4148120d981d7117b0207c98001148073e9d4542fb",
+    "bytes": 2072
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/340.json",
+    "sha256": "ed834c940f85ab4f7c84fc756652d51d7a2c4da5096af4ce96cc9ee00d19a2a8",
+    "bytes": 1654
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/343.json",
+    "sha256": "febfcfb0e6f3e2e7d5cca79efc28b808c492551ad6c6435696cee97576b937b1",
+    "bytes": 1559
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/346.json",
+    "sha256": "b608f92547b888e4c7c3d5eefd02409ba01769dad089e895275c54d4dbb4a61f",
+    "bytes": 2495
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/347.json",
+    "sha256": "9150544cabcea96b6ab74564262d1e3638fdd803f0149477d1bc719e3fefb9cf",
+    "bytes": 1584
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/351.json",
+    "sha256": "3ad973b84bfcb3ba19e1eea2d296a3535e9adcd42d6ff7f92fda357f6c91f469",
+    "bytes": 1853
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/353.json",
+    "sha256": "4c3dcfc424db516fa547f9f1933b548076aa8a52a6fb8b9c894712badd9a1523",
+    "bytes": 1698
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/357.json",
+    "sha256": "96df381145e0660d8fd4c22f15f167fa4d82bede3fc62b72790101b02f783f07",
+    "bytes": 1655
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/36.json",
+    "sha256": "874ff4ccda96efb9c61f88f318fad334b328ac385d7775a2558acce860efb7b5",
+    "bytes": 1521
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/360.json",
+    "sha256": "0bb50a6c64f060cbc44e263ba67b845009e5be0d45bbb9b5549b9ecfa3007e4b",
+    "bytes": 1530
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/363.json",
+    "sha256": "256eaa9904b19c0004699b3c6308437ffe9f732497ce182ebebc602f48c5b12e",
+    "bytes": 1949
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/364.json",
+    "sha256": "9bd1dfe60bf1bf0ab22e78ab37db386361f952bb9e8fc2bbf9a95c36502c9622",
+    "bytes": 1935
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/365.json",
+    "sha256": "0426217476eaed58fbe431d28dc8e1651136c2baf36b73e4552c6631b8c72407",
+    "bytes": 1613
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/368.json",
+    "sha256": "d6e14c256eb0469cb6cb790bed8150d943699590aefa2c67b0d161ad0383c265",
+    "bytes": 1610
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/370.json",
+    "sha256": "e1e5b855504b236aaca8ca774fb60290eb07284350c7b2f1ee1eb0555f19420e",
+    "bytes": 1832
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/372.json",
+    "sha256": "bc798b5b5c34803f15042c59423e81ef1587c72b01f1267055d4b3986f305ad5",
+    "bytes": 2048
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/373.json",
+    "sha256": "5b9153447e56d2232b31638d187d9d49bd3fd0977e7faea41ff4da447eb04b73",
+    "bytes": 1913
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/375.json",
+    "sha256": "36cfcbad7a81db5c4fae296bfa479e5e37ca5ad4f1866f773ff794ea63fd7b4d",
+    "bytes": 1545
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/376.json",
+    "sha256": "6a98b96546b12e5764356d67d2b56c6bc85c3f323895f5a710de2c9c20e1508e",
+    "bytes": 1867
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/377.json",
+    "sha256": "d559ceab9a4c129e2127bab2ea8c086ce2df7e4ac965b0a5a18d479e047dcc64",
+    "bytes": 1900
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/378.json",
+    "sha256": "9487d7fe993ba9cdfe9bbbeea78dd0c8062a9b03466fa1b48f7dafef226e7e4d",
+    "bytes": 1967
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/382.json",
+    "sha256": "36eed503394d91d82442faca9ce7ea5a843bce28496f2cfa7ce0da81a9986e7f",
+    "bytes": 1889
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/385.json",
+    "sha256": "1b00b1070a261d4d89142755461de1df55fe9f302cbcfbfc743f8326c636072f",
+    "bytes": 2058
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/390.json",
+    "sha256": "33eb7212f0580207ec72fc9128c466416cb7593948647bce01aa301a2b2f9626",
+    "bytes": 1502
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/394.json",
+    "sha256": "a932d25c1f5774516d58168c063f5a0ec5ed3c2768db77ce48cca0f7d228d583",
+    "bytes": 2240
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/395.json",
+    "sha256": "345f5468729c85d94b5bd819db25178c99cbbea528e027df404d92961d34d492",
+    "bytes": 1880
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/397.json",
+    "sha256": "0f6c59eb4d63a88257ebee75b370adcdab252e69ae85be5b503351e46d06e976",
+    "bytes": 1686
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/398.json",
+    "sha256": "66101b8f95d39f2a49a72f417c7de78beba9b49e0ba24dc5c645b9d805b00878",
+    "bytes": 2132
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/405.json",
+    "sha256": "ef4a6cb58079472d6ca4cc6effabe09337e28963daafbc58c15215e82633d678",
+    "bytes": 1863
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/411.json",
+    "sha256": "1069febca2b901bab44757b8424634de1583ac43978149be6568530740709617",
+    "bytes": 2257
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/419.json",
+    "sha256": "080129a9955fabee3f326b5856f792b8fca28b2c8b458cdf0e1c3b1a7297e094",
+    "bytes": 1718
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/42.json",
+    "sha256": "faa73ee3b2ab3ff56e8f962f0e7ef9b78c5c791bb635e9e8493c70d7154c3f0f",
+    "bytes": 1862
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/421.json",
+    "sha256": "88f27adf188451a758aa078f8541e593174ed9111e6da89e87697732c0a0b77b",
+    "bytes": 1981
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/427.json",
+    "sha256": "a7af1aca39c2d6a9c21a6b367a4e7ed0b8e1648f2094f86b7b1e4cb2a85c1f07",
+    "bytes": 1796
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/428.json",
+    "sha256": "467aa5de041dff244837f73afdc4bc600366a72a42601a55e5046760013f511a",
+    "bytes": 1675
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/429.json",
+    "sha256": "3fd6192e84853367b8d07acb1fa3c4863906111a56b71661c5597a051dc1f69d",
+    "bytes": 1597
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/433.json",
+    "sha256": "d8d6b35c46b9740a928f374a26290be7aa83b0acac7f48206ddd8a9618b38908",
+    "bytes": 2764
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/437.json",
+    "sha256": "38e10d6fb49836e0938be4e23b34ae942915acb2d5b189b9a5556c439f5771c7",
+    "bytes": 1924
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/442.json",
+    "sha256": "339ec516ba5b9491cd4c891d5fe536fb6580ea70e7ddc7f27f40a94bc04a3f7a",
+    "bytes": 1789
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/444.json",
+    "sha256": "8daf014b73624ae04231c48b8e7647760cf8f8cda16ee95fda5e273e89c03ab8",
+    "bytes": 2389
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/447.json",
+    "sha256": "5e4fdff66bcb3d123898b6678447254a097d0a448aeeec2cd85f561601ff408e",
+    "bytes": 1819
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/453.json",
+    "sha256": "000bcace9ad146f9a6a4020ef202d7fec2a33ba1339378e559dd93d2a29bd904",
+    "bytes": 1898
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/454.json",
+    "sha256": "7a4e95b05c210f46bac9b543d7d4c31b509804c37df60a692dfd646323991f78",
+    "bytes": 1760
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/455.json",
+    "sha256": "ee1cfc88239d3cd5fc0e8bb3165f1c51ea7da7c15e4d3129f9fcd1637627f351",
+    "bytes": 1915
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/456.json",
+    "sha256": "b6aa1760bd8255d3fdf1519af9714e03e263a20be3a87ecd5ffa925810a7f50c",
+    "bytes": 2210
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/457.json",
+    "sha256": "14f34f41c9a9bddfbfd4b330c7dafa8de0496663906065a44a74746edcc448c5",
+    "bytes": 2019
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/461.json",
+    "sha256": "43077eab3e4b72375f392b4bbd721c2738ebe9aaf3d2e0a4859e39e9a40d477a",
+    "bytes": 1951
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/464.json",
+    "sha256": "366d9754b8cd803712efd16c99226d24aa2c5028c84d2e89c2f8de2c352eb109",
+    "bytes": 1826
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/465.json",
+    "sha256": "221ca87ff53c8d57e61deeb1f32384b71871c5cb1c2255492034f1ab4a6bd2f3",
+    "bytes": 1572
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/466.json",
+    "sha256": "e23ba92d7b0545c7d3dce374ce3a5bd34336fbd5ce568f6faf0dbc0a7c23c9da",
+    "bytes": 1680
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/467.json",
+    "sha256": "675941d4f1823e474dbafc4fbd3ae3515578c4169d2f3fb2912c9ae8c77fbb8b",
+    "bytes": 1260
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/47.json",
+    "sha256": "acf9d337e3d2f65020e4dd7da3092cef9baef5b2e4b731db01d75712e3e3e21b",
+    "bytes": 2164
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/472.json",
+    "sha256": "b3dd862a39c9a958483202d97773957ff5d01bcc47bb163ab028d8c00d6e6b74",
+    "bytes": 2380
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/473.json",
+    "sha256": "c1a9b1684f033fda39963116cf8c6a9325a72ed7737f2356bbdcd9cfcd13f3c0",
+    "bytes": 1837
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/474.json",
+    "sha256": "3648634197ef33c2c2c33b0ebeae3fc884ccc49f470d012a4ad9c52a19bfd175",
+    "bytes": 1807
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/475.json",
+    "sha256": "09f1d847c2689b40fdae40f143c5c7c98f4affb7ce04719758f0ae8c8b2b8748",
+    "bytes": 2156
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/477.json",
+    "sha256": "0c7d86e913c31748b17de505f815e28d3478195ee077e8140a971368a4e373f1",
+    "bytes": 1580
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/479.json",
+    "sha256": "c6c9ae278b3ac4c686b71f125cdce97cff33dfe8839d6a317dbd80d4dd581f76",
+    "bytes": 1235
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/482.json",
+    "sha256": "c6b82fae86227de215e88bb295eeb0e0450ab17685adfd682b2f87e3497a9faa",
+    "bytes": 2374
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/486.json",
+    "sha256": "7a600efe20c044c79f544b3bd85835549b6fee25aa3527bab74d514d48330774",
+    "bytes": 1994
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/489.json",
+    "sha256": "3e8e879d8f94ee7c2f362abf72466791091e583e2a670f225a27fe03c4c989b6",
+    "bytes": 1792
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/491.json",
+    "sha256": "53fc30d0ba50f9a617434af0c9707e73fb536fa2dc3ff833f81a72379e54b9a6",
+    "bytes": 1700
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/492.json",
+    "sha256": "b8db32b69207db38af015489ebe426803b971c539e71298df9beee2ad7992826",
+    "bytes": 1803
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/494.json",
+    "sha256": "37cd3fd222df37500b034ed6823ae5c0a7622f0480a6fa8a72deccce75edd144",
+    "bytes": 1943
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/495.json",
+    "sha256": "264e3684b5665982a8de4cad887a22077ab39012c646195cf058bf05f47c6563",
+    "bytes": 2060
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/496.json",
+    "sha256": "4df0dafd8c81590da98898d33460af354ab32ae2c2672e4878c1a81339f0c8c4",
+    "bytes": 2124
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/499.json",
+    "sha256": "b9788adde66971771fe7df05a1bb069b1b9c9be01b3ed08054f67b18322585e6",
+    "bytes": 1758
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/508.json",
+    "sha256": "d558f69fc795c944c148d2b444f4284a064ae3fe86c49b1f98ac1161ee39e6a9",
+    "bytes": 1777
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/509.json",
+    "sha256": "1d85e215504268973188c94fe9d12424ea81ba88ab256d906b59c9f2a7a5e206",
+    "bytes": 2401
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/510.json",
+    "sha256": "08f1c309823c642b670a7f18546eacfc2f5f3d93d69ea933d7f092549ac94430",
+    "bytes": 1810
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/514.json",
+    "sha256": "d51a30bb2ed6e55549ee3ae144c7ac44cd65ee85db4ff3d82b8b6cfb3d7c8e55",
+    "bytes": 1702
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/515.json",
+    "sha256": "946f5f1ae9bfb84b8e8289cef8ced5f363341d4da46272d418b3ad9213d2a84a",
+    "bytes": 1846
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/517.json",
+    "sha256": "ee49e2bcbcac4d67332b26bda9481b5b7a5fa7da8e49ea33dfc043a1af39a270",
+    "bytes": 1520
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/519.json",
+    "sha256": "02143aed4327cc86768fed7b8226808ed5d0adf47742f9af84fc9d4f3d35d95e",
+    "bytes": 1716
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/521.json",
+    "sha256": "21aebc5116c5f2775350cb36844ed99ee58fa752d5734e664465384e9d4a4d06",
+    "bytes": 2535
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/522.json",
+    "sha256": "68e034247f76f48c4c1a276c017a3376fc4151bfcd06d09345e1d37feff09c4d",
+    "bytes": 1625
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/523.json",
+    "sha256": "a025f88dc40f0c01f769b056b4da177272edc370ccba2ce8e297faa6b76f1d20",
+    "bytes": 1517
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/525.json",
+    "sha256": "10e4bcfe8bdb5074556b537cfd5de80822a5df487f9e6a92be115d83d99699dc",
+    "bytes": 2223
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/526.json",
+    "sha256": "49a4c791c50215ae7f784f1c1457d6481188bd31c1d59751fc921e9dd8233d8d",
+    "bytes": 2081
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/532.json",
+    "sha256": "9753fe71356c1f5ac485b3d5e183686f6dc218f058eab8b8bd54b37d452867d6",
+    "bytes": 1509
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/534.json",
+    "sha256": "31645b4feff65d759e031ae5ac91f331bee75767a133e49de1c3b0cb28b89569",
+    "bytes": 1740
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/535.json",
+    "sha256": "ca1741dfe0717c5a85a40ad742da63db8ee2a31e13b0d80a36be56fd58b03f99",
+    "bytes": 1819
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/537.json",
+    "sha256": "3a440141b9a77c6ebd32f0cd2dd372b4da846cd2ee9aa53b54a51e4522b0aeb5",
+    "bytes": 2663
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/538.json",
+    "sha256": "9a1797331aa48c893fcb206c8cc09b66dc835c070e236273615ebab7f15bfd24",
+    "bytes": 1336
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/539.json",
+    "sha256": "4a85ae5510ceefcca848de3394ea15cdd50ae0b3acc580aad26f2ed58ad26355",
+    "bytes": 2211
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/542.json",
+    "sha256": "b82eddbdf2247ee5e518e4169f6b05ce88292bc8d532253da68f8e4b43cd07eb",
+    "bytes": 1664
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/544.json",
+    "sha256": "574fd9f11e90efd39c977b68286e4ebf532758d7288c332dbcea4dc6fd3386b5",
+    "bytes": 2383
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/545.json",
+    "sha256": "cbf44940b123f5b7cd0e9e67b920b598e4711794ace6a7f758892b46dbe07968",
+    "bytes": 2043
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/546.json",
+    "sha256": "1becc803029271cde322f8fa95dee8fa23f50b2a4a805af8990f41eaf536bdff",
+    "bytes": 2324
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/547.json",
+    "sha256": "902ba1e44f666497394ae35e3b49b09b6bcdb816c30e65ec6522869d667f2945",
+    "bytes": 1704
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/549.json",
+    "sha256": "1aefe86c8b71d25269f7628317a2511604bdc98cb51d7b6bc22950699194c6d8",
+    "bytes": 1631
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/55.json",
+    "sha256": "076113a8fdc3adf48fcd5da8b23f2cb1778a93b95f7138f35bb46bef53cc123a",
+    "bytes": 1477
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/556.json",
+    "sha256": "986b4f3d6705af6278ca8009a74a0a4af9cd40e87128ea2dff39ad51127b48c6",
+    "bytes": 1913
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/557.json",
+    "sha256": "ca9ee8786e6833305d1da9f969d3868325c00d733320354db606bf570f359fcb",
+    "bytes": 2000
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/558.json",
+    "sha256": "879b80f99b3553ae36abface60c04f313cf3e7a2166bd370e8056f3f33749f62",
+    "bytes": 1659
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/568.json",
+    "sha256": "0d7c19848cb444674be0c457a71aef97237ff30829ad5cff0a612a9e6d2a0327",
+    "bytes": 1960
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/57.json",
+    "sha256": "f4f570e523fd29d52533d32b6466fac7534ae2687c4a7c24cfb6ba5661e7990a",
+    "bytes": 2021
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/573.json",
+    "sha256": "728a8d13e0bbd4d0f06eba192769291e231fc1071ecf05e2d2e02a1a007cec6e",
+    "bytes": 1578
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/585.json",
+    "sha256": "d9f927335db5782413d7d1613df3c9716d19d4f8f601ed1bdca960f0cd4f4776",
+    "bytes": 1754
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/587.json",
+    "sha256": "16601a5ab989976f9247b5b36bac917ac0fb64acd50d490fa04712430f66f705",
+    "bytes": 1512
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/590.json",
+    "sha256": "3a5e87b02bd049a19df688bf32c061e09e8e4443d0bb7a2db2c9acff0fc244bf",
+    "bytes": 1661
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/591.json",
+    "sha256": "e7bd802901a66058bbe3eae3e204708a928b9fecb1afaef7d0324020ef386a9b",
+    "bytes": 1492
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/592.json",
+    "sha256": "a4e104309a704454ab167444f12f056cb44376ba898a7e7691f0878f7ab59be9",
+    "bytes": 1960
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/593.json",
+    "sha256": "7df1d2d914007fcb4a11a8406bfd70e3bb1c6d1189278b67035e73cbb90f0f37",
+    "bytes": 2414
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/594.json",
+    "sha256": "f231fbc9691148b5715500f00f21b0b7ef21e01bcd7ce99f12817223b696c4c5",
+    "bytes": 1550
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/597.json",
+    "sha256": "9e43c278e92d1cfff43033051d215cc17f2a1bfef2bf389661470fb5acfebe21",
+    "bytes": 2299
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/598.json",
+    "sha256": "435656bae381941d5006836b89c681208d91cb7f88e96bd723bcbbb3a64ae270",
+    "bytes": 1735
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/60.json",
+    "sha256": "bf32f0c9012a3a65686bccd4e6cf9972896ec4cd482f072bc1e52a7fdae435fd",
+    "bytes": 2042
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/602.json",
+    "sha256": "d985e0bc5f7fa9249c239637fc8865c1c8f67873ca238ea389c281d4d7ea2738",
+    "bytes": 2068
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/608.json",
+    "sha256": "aaecee54fd0a510346c385fa48f4365369f308fc15d7bbece7e644bdc885adfd",
+    "bytes": 1447
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/609.json",
+    "sha256": "56463aa3aa7ba3096f0b838954a6ae833b76c3f65c58c6ee6ad05ac07bd66110",
+    "bytes": 1560
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/61.json",
+    "sha256": "d2ca8401fd4af1fd00ef41655d124184d897f5fa9cba8e99e1d03c914ad525ab",
+    "bytes": 1431
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/610.json",
+    "sha256": "bb76408dd72ab1921fe675848dfe2732327343f9fa7f5381c22da9b81ff4b03a",
+    "bytes": 2065
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/611.json",
+    "sha256": "13dfbf792e1faf354258081e651d6b1467e45203c2c6faf0b783ae0544c7a535",
+    "bytes": 1770
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/612.json",
+    "sha256": "89c588021d9fb68f4d4e296054a9aef821fab260e6a0148cdf53de39a1b86ea8",
+    "bytes": 1931
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/616.json",
+    "sha256": "025c2bfebbb121b1237b32e717ad8426a496bbf3ab311b9f0d6f45fd940ac38f",
+    "bytes": 1499
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/617.json",
+    "sha256": "ca9151d58605935e614d8d9f0a5a1332287abeef3b702d3f1ce2af37ba6594de",
+    "bytes": 1634
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/619.json",
+    "sha256": "07899bae6077a789a61513717161e1f433c8dd508ea18ece20c697a410d1dd1d",
+    "bytes": 2074
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/622.json",
+    "sha256": "0ec1a9a71f2827c9fd685ab7b46eee1e6dbe8bd9bd09e662d20c12e167e55103",
+    "bytes": 2239
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/626.json",
+    "sha256": "0ffaa5fd7306072f3bcb5a756a00f9196b1bfcc92b7820b24ca67d9cb8718561",
+    "bytes": 1857
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/627.json",
+    "sha256": "c593b62f6399e9f2501f6264ee22fb11735d39d5a5723d4570d42e95b7810690",
+    "bytes": 2130
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/629.json",
+    "sha256": "9b1526c25fa4df0a3531cdcdeb9f333463d85f0e606f339107a8a2aad1fe2055",
+    "bytes": 2155
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/63.json",
+    "sha256": "ddaf825e74f057fcd8949abc1dc0bd2b62b6b839f6480d6d6cf3e9ffc3ea2935",
+    "bytes": 2247
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/630.json",
+    "sha256": "ac06351f06962f7349efc60ed3d9d132104e1c31cce2cbeee399fbcac5a56971",
+    "bytes": 2087
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/631.json",
+    "sha256": "f79dd4b26287742305622818f12eb883564d6d468d929fdcbd9502e8b8c4c775",
+    "bytes": 2295
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/632.json",
+    "sha256": "f6d7dee1ffa32b60cea25241c74f8b1ae72a79077dc69efa26b3654452a05de2",
+    "bytes": 1270
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/633.json",
+    "sha256": "012c9a536d8ceab9c6c27dc4af29fefa370ae84dfd16817fe1c1f81f97acf071",
+    "bytes": 2627
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/635.json",
+    "sha256": "ce12ec2d1f825bcc25d9fc8ca151ce5f1069574123c6825c1d569c0bdf35533a",
+    "bytes": 2031
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/637.json",
+    "sha256": "ef6b93e5d99bf8d68b3812315dd981571252f38cdec97ae78e9cda8d44a8a4ef",
+    "bytes": 2287
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/638.json",
+    "sha256": "663e8ae2b14661ceb413d3caf30163495cc3d2aae79c3447116c93eeab1477b5",
+    "bytes": 1930
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/639.json",
+    "sha256": "6b292a0edc48f899a41fbfe8ec8d4f622344abd8e0d2935f5ed806fb99de7818",
+    "bytes": 1670
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/640.json",
+    "sha256": "8dc5b097a7d4f22aac9121b18c8b4bf51b1b08b7a0fb514835a5e517a043aea8",
+    "bytes": 1491
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/643.json",
+    "sha256": "6a68e13df416e2bdba7be3f52fb43389f1e1998bb37d99c4f3f48230f4601bff",
+    "bytes": 1574
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/644.json",
+    "sha256": "5b2ec636c0923ef4fe9ecf1f4cf5938661a214f5dc1bd4959fff06be5b9b2aef",
+    "bytes": 1799
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/645.json",
+    "sha256": "f7d0e648fbf292472597718322d27494690d680900b21b93cac3e7f47db03211",
+    "bytes": 1423
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/646.json",
+    "sha256": "1fe8381e8a5aff2b3b30f0396946854fc0ecee6ce8145da6bc392cde22d18490",
+    "bytes": 1742
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/648.json",
+    "sha256": "0a9dd69ed77f0255950792dab631a7ff531f13884c957bc9b2db8727344a2ff1",
+    "bytes": 2119
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/654.json",
+    "sha256": "8a33a9b9a1f9cdaace6f7744867c8f5c7ac8d6bfee73aa9979e550901fca9cb9",
+    "bytes": 1994
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/656.json",
+    "sha256": "d7edfed41d73538a7062211897e1f2f594af5d1d709078357c8eb795d95be80b",
+    "bytes": 1820
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/657.json",
+    "sha256": "00d023687a837452a908e62897b587cae675ace5ae5d164d760aa8c40b3231ff",
+    "bytes": 1690
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/658.json",
+    "sha256": "b6fd7a5c36bd5ed396b1a9489752a5bc604aee8871aefea596fd71fa09c89890",
+    "bytes": 1639
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/660.json",
+    "sha256": "7312c1b78a69c8ea5549ef6dc41d62302eef5c893855a107c5392b472ab3ae7c",
+    "bytes": 2009
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/662.json",
+    "sha256": "3a5248f265daf1a080dcbace10bb16050782b3df0d7e3eec2f9fab0614daea4e",
+    "bytes": 2045
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/668.json",
+    "sha256": "d69a8f7fc7dd0dc27e9060b57bb77532eba578be998e943dd3abfbe2deb86417",
+    "bytes": 1775
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/67.json",
+    "sha256": "67c674e3f96afa13bcdbbbebd2700c14e5cb3de5adf201ccbd7bfdf39a1bd7b0",
+    "bytes": 2041
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/671.json",
+    "sha256": "bc49151cd427a0b527e78a6ad80116d862daf6093fcada75cf57ca396ce798a0",
+    "bytes": 2374
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/672.json",
+    "sha256": "cc02ded6533e58c4cd48d5e405fb6855dc59e68eae74ac2d8eaaf9a68c4d1044",
+    "bytes": 2533
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/679.json",
+    "sha256": "15a0d6e46e636f398069758bdc2761c6f3e050c8d7ca619bae98f3cfb4e3e9c9",
+    "bytes": 1329
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/680.json",
+    "sha256": "9d704c4e26f58c5beb24655d3b40d0361a577be5b43699be3281386df04f9ead",
+    "bytes": 1703
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/681.json",
+    "sha256": "99e718fb56f6a679806bd50511a7762567644c02de53550a32aaa6da6dd24b52",
+    "bytes": 1431
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/683.json",
+    "sha256": "a33390f08c2171e311c937788a79b8bf51c02f9f299ad52087836475261e3adb",
+    "bytes": 1985
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/684.json",
+    "sha256": "a38040d073ba6d7d0914aea39996b92e5e4610a95980fb5094c7e57adb47ee7a",
+    "bytes": 1579
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/685.json",
+    "sha256": "3d9b8df341b4ecb67ce3ede44cb60a073874113925bff71f97c05f210ccf2661",
+    "bytes": 1623
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/687.json",
+    "sha256": "5fc59e91c2fa0a9b736cf74352abe88297ec69153cb672b8b837939d31c76451",
+    "bytes": 1772
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/688.json",
+    "sha256": "abff586eb531085ea2b983f09b9b75614224e21409571030b211f11140dc6e92",
+    "bytes": 2275
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/689.json",
+    "sha256": "6f5ab6411c6eae7159c14d49c6e005ac931ce805b806bd37c4c8b7d1731b747e",
+    "bytes": 1850
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/690.json",
+    "sha256": "65b8a3827443ec27b6c355f182872aa71428e2de34b66a37ae47e41fcffe05bc",
+    "bytes": 1802
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/691.json",
+    "sha256": "1108052cdffc3907402d1a60e945edcbea2409a34b2cfdaa8dc9cb92cf982897",
+    "bytes": 1952
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/697.json",
+    "sha256": "876818ecd6974178cd853ea354ce9fab4a5d36898222eb4f0554a8282db10604",
+    "bytes": 2027
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/699.json",
+    "sha256": "cbd2db487c4149085efa2fa42cbab9f77a48e69b3a62972b33f3ac176d3bd8d9",
+    "bytes": 1984
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/7.json",
+    "sha256": "b452e5fc5aeb98cb00439c4f150449bf20e7513b419468a115edd5fd719d080a",
+    "bytes": 2585
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/701.json",
+    "sha256": "e9cc114a93d32b56831be1a8b06a25a9ac824a4dd8a17f262f295c4af0ada324",
+    "bytes": 1912
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/705.json",
+    "sha256": "60fd66b0ed38254b14f873c0b8032a21148b1bffd88f13982de4bd0138aaeab3",
+    "bytes": 1889
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/706.json",
+    "sha256": "0f1ba7a3ea01093396b8c695eaa683900d3fe53787bd1287615e1657a1df645e",
+    "bytes": 1712
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/708.json",
+    "sha256": "fceb914209b3070f1843d521cc5b63ae511a2da561ee8375a88936f7e68a8249",
+    "bytes": 1858
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/71.json",
+    "sha256": "02d6039f6311174a851b051c43e71acd09bdb4194be10a649548171d707cf6bd",
+    "bytes": 1674
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/710.json",
+    "sha256": "a5d19b71b31b2550d2c25a18c3c4da3cfaf5a8e783cc6e2906bb0ee4d810c107",
+    "bytes": 1725
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/717.json",
+    "sha256": "86869540dc79d3e63678cc23966dcce0d0ac1bc7b929e44485e13cb3dbb547f1",
+    "bytes": 2144
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/718.json",
+    "sha256": "b67e27de07b4864a6c06f3c00fb1b38762a1f90d47897ec4a8710cb962d84b27",
+    "bytes": 1544
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/719.json",
+    "sha256": "53280f0ef246cc9f29642f0e49dc45f06167618359ff94f32887e42f79fec6a1",
+    "bytes": 2018
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/720.json",
+    "sha256": "b23f385641b2ca395eb629d923a5296401fadbda039f4bb09734e502196b92f7",
+    "bytes": 1738
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/721.json",
+    "sha256": "00f678a5e45ce3b3701b16c59485334d35a16338a4c842c3bfee29c5cc8f03d0",
+    "bytes": 2065
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/722.json",
+    "sha256": "aa3d6f4116a02df6997e000ce7524a2257d7e970f350e20d983aff488f989523",
+    "bytes": 1407
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/728.json",
+    "sha256": "b6cce0e864fd53fb786328f2532a1f112e074f5e524a97c643417ef791377eb7",
+    "bytes": 1931
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/730.json",
+    "sha256": "810d6585218e247c998bfa7ac6d8ea5f27bdd8bda35a816b2e83e93d41ce2c3c",
+    "bytes": 2831
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/731.json",
+    "sha256": "66f470aa26c3c7bd1b20af8eba324887907a57ce76095f098755174a6c3a3662",
+    "bytes": 1510
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/734.json",
+    "sha256": "00820372302f5fac6af4cca57cc5fb89cfc5f297a2660be921dc322b42f29f79",
+    "bytes": 1888
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/735.json",
+    "sha256": "c572c6e0bced52eee4147571719722f55ea3c72efbd71fefa7f9978b99be1347",
+    "bytes": 1835
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/737.json",
+    "sha256": "5e5020e70e56e78274a18e6089c0f36a168eed837b94715dbc5ae29d81de75a7",
+    "bytes": 2026
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/738.json",
+    "sha256": "fca314c75eecf847c3305ad6fa67e58b26e6cf5fa5358c286861c9c317a029d4",
+    "bytes": 1690
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/739.json",
+    "sha256": "c917d9b55f95dd0b95fb246746e680d9e156a0abbc66872eb58d7b53aa093449",
+    "bytes": 1877
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/740.json",
+    "sha256": "8445e7f3cdc7bbeec6640faf2c1bf0c2dd9ebe0f8fd7f5a75933a99f7724b898",
+    "bytes": 2120
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/742.json",
+    "sha256": "51b33b1cd78e076be28f4ed5c221feb443fbb5034b7bf3778d3bd10359fc3e66",
+    "bytes": 1982
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/746.json",
+    "sha256": "a8a83b275baf2b9eb11b926821b0140d5184ce1714a27d6bd2affe20365e3199",
+    "bytes": 1571
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/747.json",
+    "sha256": "fee81530aba23e34cc8ac8cce03e8355233f05b43d750d687f5e3f672943d087",
+    "bytes": 2046
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/748.json",
+    "sha256": "c97835026960c4ad59a8f39bc612b56b6545184365acc35e5ebef10ecb8f764a",
+    "bytes": 1728
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/750.json",
+    "sha256": "ab3318f54ac0d13a2709923f3bf34d874958c20bf3703dab43643284d023660f",
+    "bytes": 1799
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/755.json",
+    "sha256": "ac6ed52923dab66a5db6553776056d6c9ba8dc41e304e9a8c45461124861f0ee",
+    "bytes": 1917
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/756.json",
+    "sha256": "64bc9305ed257d8b84343215a68d296003a3543c3b6e18544b04e46098977ac9",
+    "bytes": 1938
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/758.json",
+    "sha256": "b1e41b8340195b725ce6d6c07ca0e22d89a5df2ab17aebbdf8a053b28c5bfe8a",
+    "bytes": 2408
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/763.json",
+    "sha256": "bb314a7720162b99e78b1b53c13904370e033a3fb94906e40259120b7d534403",
+    "bytes": 1657
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/765.json",
+    "sha256": "6aa0a3889b1aa2f485a62cae9761984de9f6e498e2d474aec9276c3472f03e0e",
+    "bytes": 1508
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/767.json",
+    "sha256": "c17e1bbb00a6920da2b4cbf989df2d671e85e04b1fe455f7139ae5733e3f3da2",
+    "bytes": 1524
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/768.json",
+    "sha256": "48983e9fdcd0be07359b22053fe932288018f1940a7d32ef611564e0a0228f02",
+    "bytes": 2223
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/769.json",
+    "sha256": "2ecdb0debd261a08356a8b50d7fbf1bb00372ff572924bb745496fd4fcee8ef3",
+    "bytes": 1912
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/771.json",
+    "sha256": "afb0f2b1ee11551cb4db7dd1554631f89649626c7b2583c1cd0b681570aaad16",
+    "bytes": 2430
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/772.json",
+    "sha256": "4cf86f15d6503c337140e6d2ffe94747b8c28e200511565feea6474640e6c928",
+    "bytes": 1785
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/773.json",
+    "sha256": "1893d9259b5e519e04c4fafcf4d09654d34298377f2e022c3018849ee1c8e726",
+    "bytes": 1664
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/774.json",
+    "sha256": "5c2388adf6aa6529427c5ab3a51d50253b24f8bc1c610b4363c8213572788e19",
+    "bytes": 1469
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/780.json",
+    "sha256": "5f25337529f799f9c9d2b8729761b583d8c43ba96660469068e6b628ef12640f",
+    "bytes": 1908
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/783.json",
+    "sha256": "35d7a30dbe0ed055809153a53d68f0532074bafb20fc14a3e9824e8a06f74368",
+    "bytes": 1916
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/788.json",
+    "sha256": "e779c9b083006e2f40ba86f2270e140c0e59de8dec2c55baf8bc29a6f879d653",
+    "bytes": 1567
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/792.json",
+    "sha256": "b47d36523eece45ba2d75c27a7c6f63bb44ff9a4eb465b1740b6dc99f74bf65f",
+    "bytes": 2116
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/797.json",
+    "sha256": "8a972cf3246cf589c3ea905a39b7fb9915ea7675640011ba50fc4130ff886f50",
+    "bytes": 1521
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/798.json",
+    "sha256": "55870e1c584dacd5c10412e6b0fce8030b3e1b76b41f8d3ab4afe2c9dbdc2e0c",
+    "bytes": 1810
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/801.json",
+    "sha256": "a01aadff6aa9f86f9b31649719f32b6ced042631c5ebbafc5f3627339660010f",
+    "bytes": 2735
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/807.json",
+    "sha256": "cdda24ffd50312a2992d76cee220f8201fe090f385f7ae6b0997d12519ee160b",
+    "bytes": 1840
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/809.json",
+    "sha256": "cb3b199bb135cdd6d2adbfb08b00217e82d0e3a599311dcd341ccf66f0add879",
+    "bytes": 2499
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/813.json",
+    "sha256": "e80ff5f7c4af669e3bbd3b2f76ac1c51d3895483f39969e3dcf5170826246940",
+    "bytes": 1432
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/815.json",
+    "sha256": "a4ce6dba41b40534cc8f844097ce7ed482d18ca8210d5b73886665bf6d56741e",
+    "bytes": 2211
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/82.json",
+    "sha256": "573b2a485f6ee2322eebc5410c34f91ac9d3562c323b45477c363e67d8b68d76",
+    "bytes": 1849
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/84.json",
+    "sha256": "79f3720db28324feb62ece515b11894db3f69382a0c74ada53bb8ea1a86e4c9d",
+    "bytes": 1647
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/92.json",
+    "sha256": "9492314549235b7422329b315c59b0c0673b316ba070826f8cbad8bbcefb362c",
+    "bytes": 1745
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/93.json",
+    "sha256": "d7fe2830ebf344773cae3e976a127c0c202c9762c09f794ef754ffa5cc5fcc45",
+    "bytes": 1773
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/train/94.json",
+    "sha256": "30608e6ee2f6ff03d6f359e2eeb870d58eb5ec92559044245b32a47faa54092d",
+    "bytes": 1820
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/validation/100.json",
+    "sha256": "01aa682a586a83baec15b88d97617f8835bcb57cd99f32585f46c65c858bb33f",
+    "bytes": 1531
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/validation/103.json",
+    "sha256": "73b7c6e62bce931fdebd9d17cc21a703f46f8ef59c21b4b4a03e28649a092afd",
+    "bytes": 2073
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/validation/104.json",
+    "sha256": "61f0c00a02667ec233723301f44d9876a7cb0ee401c5471f9b0927ced5305199",
+    "bytes": 1780
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/validation/109.json",
+    "sha256": "e96f84a6f65deaa2a3385ceebd6cb66b3e6bfc734b86056790a7240cd1dfa3a2",
+    "bytes": 1653
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/validation/113.json",
+    "sha256": "320a8c0f7dc73d924505a6752dd7b4d13c95e321e055b0255c68871084cfb24b",
+    "bytes": 2188
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/validation/123.json",
+    "sha256": "07217d0923c1b36f45c0f5fc2d14daff7418622e68152a8821b471505394d03b",
+    "bytes": 1447
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/validation/137.json",
+    "sha256": "c12505649ef210d521d77abfaa1c943d4efc21514e042d360b2ec6a04f345ac6",
+    "bytes": 1592
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/validation/138.json",
+    "sha256": "193ae7182fc5e4feb5beb90813de6254e3b2409e095a4049ddb105f9d82189ea",
+    "bytes": 1672
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/validation/146.json",
+    "sha256": "ab30c3ff4fb3ca82b5e128588b79bd9f7bace4c4e2be3e3d2394a094760df483",
+    "bytes": 1851
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/validation/153.json",
+    "sha256": "3fcc675e9646c0b493dfc9246954c88b9dbf74aed3aae5d5c32c575f6a25226a",
+    "bytes": 1788
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/validation/160.json",
+    "sha256": "f7ac0d2cd93453bc7ec6d087350d3ef6ae96ac8dc7a19204acf3ba371f1adbc8",
+    "bytes": 2205
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/validation/165.json",
+    "sha256": "2902c62f617e502388d656c20cb33fe22e8cf480931316c37168db135e41f85c",
+    "bytes": 1915
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/validation/166.json",
+    "sha256": "6c48c6b37f010748e4bf6e3f835330f651193a6da63aa8fb46285bb30f8416c6",
+    "bytes": 2216
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/validation/173.json",
+    "sha256": "555faf7529b781adf7952b63a993ce0dfddaa6d22480d7394629749f67460815",
+    "bytes": 2009
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/validation/186.json",
+    "sha256": "aecd29faf5282a1316140bc141b2d568f37e00a87b3d50ec20f59a7724f18772",
+    "bytes": 2002
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/validation/191.json",
+    "sha256": "3c956e3ff1fb7c474d5383e4c3b5716e83e6271e04e5d820723d1ef8fcf00ce6",
+    "bytes": 2392
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/validation/222.json",
+    "sha256": "32eadc65d99bf4d4116ad0d96375b8e1be32b6b5f247c5660f6362a2fd3c4678",
+    "bytes": 1693
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/validation/225.json",
+    "sha256": "f6ec599ca46831130a755291f64ca12a967aa12ac09ee2f87e3486c33c87b9ed",
+    "bytes": 1721
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/validation/233.json",
+    "sha256": "9745406a1586f10388cf182ac33a092948fdc9a6759cf3d4bae6a92add5f7798",
+    "bytes": 1941
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/validation/239.json",
+    "sha256": "353a85b8f9c8ac70712aaeedab58b0c89129725d3140911a753357fb342a5645",
+    "bytes": 2299
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/validation/240.json",
+    "sha256": "3ba68f22e14d5bd96c4cda9a93256c73469db8587001864fde92181c183de1f6",
+    "bytes": 2336
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/validation/241.json",
+    "sha256": "308949662b6288e36c84190dd6dabb07687bee43f22b02e96e351c6237fe4b5a",
+    "bytes": 1674
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/validation/247.json",
+    "sha256": "7f6adcbb39016bce7c82dc0a1def56ea6a9618d3118501710f4a3ce56e308273",
+    "bytes": 1451
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/validation/257.json",
+    "sha256": "d024b50e430bedbfca8cb45aaa040ef18b307f0c483c3b3f4f53425444aa6487",
+    "bytes": 1975
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/validation/261.json",
+    "sha256": "d4902570d0f28d8543adc0308a30383407435fab3090e315f0d2254f760f80e1",
+    "bytes": 1777
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/validation/266.json",
+    "sha256": "2e5912eea7f2c25ce3a2ead5331b5e1a3071e394e2c4f8b0756e8b7095cd45ed",
+    "bytes": 1728
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/validation/276.json",
+    "sha256": "c0bb6a4da6d265cbff8d4b80dafc96ed8b9dd9850945639049bba91c9dbfe875",
+    "bytes": 2337
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/validation/281.json",
+    "sha256": "1964b11d290d39cd09c77a0e6d87cd01937473f176482f635725864808e614a5",
+    "bytes": 1873
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/validation/295.json",
+    "sha256": "ef9f0fbfc62115d7520b116c8c6017e4f93d7d529d743fe3d24dd52ecd916c02",
+    "bytes": 2105
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/validation/298.json",
+    "sha256": "70cff762bd27a742b9d20b2fc9ed59c0760f4da31a98cd64731716567b3037e3",
+    "bytes": 2159
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/validation/301.json",
+    "sha256": "7b6b6b95c8436c4ab05c3d963d70032a8b74a6789f83816e1085c30f3ff76190",
+    "bytes": 1930
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/validation/325.json",
+    "sha256": "1aa49629753c5f3d4fe5044e7d0485dfac8e7fec2dd09545f2e7844844803897",
+    "bytes": 1822
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/validation/335.json",
+    "sha256": "7105a75a778a795a11a0354dd5be87ff3908e3fc24f828db2760bcbf8ee65c17",
+    "bytes": 1949
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/validation/344.json",
+    "sha256": "01c77b18cf95d65b494a1471411636af1187e21e690869fda6fd556d3682b79f",
+    "bytes": 1802
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/validation/345.json",
+    "sha256": "48958b3410ab1c50e6abd56e6e4f694f2b0a8eee9d27582a0ed1199147c1b61c",
+    "bytes": 1693
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/validation/367.json",
+    "sha256": "a7771a568aa4da5213df3176f6ded917bb6b3c8d14d400d48ac51813ae9d5aad",
+    "bytes": 1738
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/validation/374.json",
+    "sha256": "7112c453284bb710a0de01f0f4c927b5c6b7d6b691aa68443e2a880b6f821b1e",
+    "bytes": 1729
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/validation/379.json",
+    "sha256": "75a2bb8ef70a1422f4fd59bb05a61e7d6f1570ad19466112775606a95b24f674",
+    "bytes": 1552
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/validation/380.json",
+    "sha256": "58e3902f09d80d973e39f1009ecfb9713bd54dc07ebc3b96890242caad1e81d5",
+    "bytes": 1849
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/validation/389.json",
+    "sha256": "1bd4132eb2ea51782129737050b01a164b6e6aaa9664a5161aa9cb32626e50e7",
+    "bytes": 1734
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/validation/399.json",
+    "sha256": "7859bd52502f4354e124ede43b82e145deb419ea25e14254455190ad164716fe",
+    "bytes": 1728
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/validation/410.json",
+    "sha256": "ca43067d2b995893cb484491c3b319e0349afebabaf3e2fec689fd5e46472f9c",
+    "bytes": 1681
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/validation/412.json",
+    "sha256": "d54543db6d79358919a965f283c7957ae7106e8def268079aae62df07704d6ec",
+    "bytes": 2054
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/validation/418.json",
+    "sha256": "c7a40ea2391317d661745287c0535e3d349e1241aa8735b6ef2b3b2e239c15d8",
+    "bytes": 2051
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/validation/425.json",
+    "sha256": "e77ea3a5ad4a2df50f1ccc6e96d7b4cca93ada54997b6af97888cde296d5a8b2",
+    "bytes": 1671
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/validation/43.json",
+    "sha256": "6167c6b26abdd3c0e7dfe5b615e41e10ec1cdf009b07e0448392b7c407c41d8f",
+    "bytes": 1974
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/validation/430.json",
+    "sha256": "d83052abaf9c1bca67ef90f72a44f7ff05c2cdba532a440292a08678f055f386",
+    "bytes": 1782
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/validation/435.json",
+    "sha256": "94100ed5f71a89fb771a29490f12e799063c5dd2c9b7d98834c60bada110c9b2",
+    "bytes": 2339
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/validation/438.json",
+    "sha256": "b173e88e86713718a0f768c2a28b0a64af6d2d69b46e7643d56daca08fab04e7",
+    "bytes": 1773
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/validation/44.json",
+    "sha256": "ed557ec625ce267f75f7fa4536fabf28bc2163ae942c61cee04db1727c3d3b4e",
+    "bytes": 2417
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/validation/448.json",
+    "sha256": "4123791767c4df845561160b477d3dcca811152174abaaac2f58d132c481e433",
+    "bytes": 1789
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/validation/45.json",
+    "sha256": "69ac3ca9e7065a650173e167a600ed954a13047a9cb25c5c4eec2e0e1037291b",
+    "bytes": 2038
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/validation/487.json",
+    "sha256": "ee0ba931625a1fb8c873521b018e9ccb9c6c89259e0872d863a0420102cddef2",
+    "bytes": 1971
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/validation/503.json",
+    "sha256": "297e26e49ffdada6a9890dae9d0a40b7024b199d85f56f6b0fd711655a50fb2c",
+    "bytes": 2497
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/validation/505.json",
+    "sha256": "3e0d3954da0b971dd487f983caee8296d3e715aa2344b5a1b2513cd9fa4cd4aa",
+    "bytes": 1637
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/validation/51.json",
+    "sha256": "47fa96af9f273b5555633996debd15ff2dd258bc932532a051a0bf981c89a4d4",
+    "bytes": 2090
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/validation/512.json",
+    "sha256": "62121902b46d681619cca87cde2023bae96ff297826a4abd186fc2a81499897d",
+    "bytes": 1944
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/validation/548.json",
+    "sha256": "3dfc89944480169f8b10475b45262600652930da807515b1481618e9b83e0f9a",
+    "bytes": 1640
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/validation/574.json",
+    "sha256": "0eee2f5973e52599cdbca9258c299e26c27ad9131d168ad2167311c788eb1ede",
+    "bytes": 1665
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/validation/653.json",
+    "sha256": "9cc620fa3853311c5f42bda47c84fd96b5613c50b42a30771b0d8ea5106cc76d",
+    "bytes": 2074
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/validation/655.json",
+    "sha256": "6c41c91dad2cd1acf4a6baa92e2405d7722fcc20d12efd220d47c187c587c775",
+    "bytes": 1932
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/validation/663.json",
+    "sha256": "53ad3942187c201e427f2acef43e5c91e8cc37fbc62919a027bba0587a7bd395",
+    "bytes": 1677
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/validation/670.json",
+    "sha256": "4f3e171bb0c907d9d869c5eca510161f16f6d39d81644b3cb003ff9edf8c9520",
+    "bytes": 2446
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/validation/674.json",
+    "sha256": "30cc14198a7536584c14392b1eeb23d4c9c39d8d9f1253ae4f482dfccaa5b4bf",
+    "bytes": 1822
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/validation/676.json",
+    "sha256": "e37859acf9c36559801e23ff71c439e793daa9c036d506cf0f1edb9acaeeceff",
+    "bytes": 1927
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/validation/707.json",
+    "sha256": "899a0c6226d217bed295c5221194ef10bdf639efd19d4d0524a2dbd62f4f6a21",
+    "bytes": 1961
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/validation/714.json",
+    "sha256": "f6895da546d8c84dca872acb870019c4bffdda6fb2d8298653b0238f88bf68f7",
+    "bytes": 1760
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/validation/715.json",
+    "sha256": "5256d58f12a5b3d9d9ab5652a2a61304795e339351ad32e374351b61be6c870e",
+    "bytes": 2445
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/validation/736.json",
+    "sha256": "0ca43034ca073b2c9670e9677adaf2d11cdce79cc3a0fc302d70125ca4dc86e9",
+    "bytes": 1620
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/validation/751.json",
+    "sha256": "d14f2b9db82aad1105b822c0edb09d6169c5840ce4860f9f342b7fe8e58f5bef",
+    "bytes": 1545
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/validation/759.json",
+    "sha256": "534c6a7e29a8970b13a65256cef7bfe8aa7aa52db1ef6fb5125d8e881da8e3d7",
+    "bytes": 1887
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/validation/77.json",
+    "sha256": "74081059c84288d6b0815130a28a1206061baf745d0b008f1e82813a5cc056eb",
+    "bytes": 1841
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/validation/770.json",
+    "sha256": "d9f595f4c66da7dac579f7dcee15723de8da3397ba61c5a0f1f87bb135a30a40",
+    "bytes": 1370
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/validation/779.json",
+    "sha256": "7c7706a5ee4495a66d7eaaec659b0bbf4b73587c329acc30b88791a47bf1430a",
+    "bytes": 1756
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/validation/790.json",
+    "sha256": "327b442954a22344a53731182c058010a20c2dec69de12963327c8ca1f2bafdb",
+    "bytes": 1656
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/validation/799.json",
+    "sha256": "b0a742b39fb03e14262775b3e1c07939589f972a219ba80e0c2d526ad53a6e39",
+    "bytes": 1840
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/validation/802.json",
+    "sha256": "5117cb845c9d11f6478de8788ce14ed11ea1c3567bab5ac7efdfe3d403762910",
+    "bytes": 2098
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/validation/803.json",
+    "sha256": "bf5c2471be25b9757edd48b5dd97dc6247f560f941f2cfe25840eebe8d358a70",
+    "bytes": 1571
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/validation/81.json",
+    "sha256": "a6c05934ab626925e535ae8ca5975b0daf1c349cef8b88ce236f27f0c2b59260",
+    "bytes": 1846
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/validation/814.json",
+    "sha256": "dfd408c85e5a0c13232777a3cfb482a2b413378ad7139c74dcc8e690260be981",
+    "bytes": 2123
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/validation/85.json",
+    "sha256": "f8ea275e34b7e75f7e6332c1c082c337df79984e888f0469c387fe8bac2e2701",
+    "bytes": 1785
+  },
+  {
+    "path": "experiments/selective_geometry/runs/llama_truthfulqa_full_seed0/raw/validation/99.json",
+    "sha256": "8c7159a94a78c262a37b7f2d5b16279124a88c8438c712a48054bbd52cf1d188",
+    "bytes": 1795
+  }
+]

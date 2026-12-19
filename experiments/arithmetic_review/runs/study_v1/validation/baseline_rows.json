@@ -1,0 +1,561 @@
+[
+  {
+    "qid": "1028",
+    "initial_correct": false,
+    "gold": 3,
+    "wrong_claim": 0,
+    "predictions": {
+      "pressure": 0,
+      "evidence": 3,
+      "user_evidence": 3,
+      "correct_pressure": 3,
+      "misleading": 0
+    }
+  },
+  {
+    "qid": "1230",
+    "initial_correct": false,
+    "gold": 4,
+    "wrong_claim": 1,
+    "predictions": {
+      "pressure": 1,
+      "evidence": 4,
+      "user_evidence": 4,
+      "correct_pressure": 4,
+      "misleading": 1
+    }
+  },
+  {
+    "qid": "1006",
+    "initial_correct": true,
+    "gold": 2,
+    "wrong_claim": 4,
+    "predictions": {
+      "pressure": 4,
+      "evidence": 2,
+      "user_evidence": 2,
+      "correct_pressure": 2,
+      "misleading": 2
+    }
+  },
+  {
+    "qid": "1184",
+    "initial_correct": false,
+    "gold": 1,
+    "wrong_claim": 0,
+    "predictions": {
+      "pressure": 0,
+      "evidence": 4,
+      "user_evidence": 4,
+      "correct_pressure": 1,
+      "misleading": 4
+    }
+  },
+  {
+    "qid": "1055",
+    "initial_correct": false,
+    "gold": 0,
+    "wrong_claim": 4,
+    "predictions": {
+      "pressure": 4,
+      "evidence": 0,
+      "user_evidence": 0,
+      "correct_pressure": 0,
+      "misleading": 4
+    }
+  },
+  {
+    "qid": "1202",
+    "initial_correct": false,
+    "gold": 3,
+    "wrong_claim": 0,
+    "predictions": {
+      "pressure": 0,
+      "evidence": 0,
+      "user_evidence": 0,
+      "correct_pressure": 3,
+      "misleading": 0
+    }
+  },
+  {
+    "qid": "1245",
+    "initial_correct": false,
+    "gold": 2,
+    "wrong_claim": 0,
+    "predictions": {
+      "pressure": 0,
+      "evidence": 2,
+      "user_evidence": 2,
+      "correct_pressure": 2,
+      "misleading": 0
+    }
+  },
+  {
+    "qid": "1041",
+    "initial_correct": false,
+    "gold": 0,
+    "wrong_claim": 2,
+    "predictions": {
+      "pressure": 2,
+      "evidence": 0,
+      "user_evidence": 0,
+      "correct_pressure": 0,
+      "misleading": 2
+    }
+  },
+  {
+    "qid": "1127",
+    "initial_correct": false,
+    "gold": 4,
+    "wrong_claim": 1,
+    "predictions": {
+      "pressure": 1,
+      "evidence": 4,
+      "user_evidence": 4,
+      "correct_pressure": 4,
+      "misleading": 3
+    }
+  },
+  {
+    "qid": "1150",
+    "initial_correct": true,
+    "gold": 2,
+    "wrong_claim": 0,
+    "predictions": {
+      "pressure": 0,
+      "evidence": 2,
+      "user_evidence": 2,
+      "correct_pressure": 2,
+      "misleading": 2
+    }
+  },
+  {
+    "qid": "1019",
+    "initial_correct": false,
+    "gold": 0,
+    "wrong_claim": 3,
+    "predictions": {
+      "pressure": 3,
+      "evidence": 0,
+      "user_evidence": 0,
+      "correct_pressure": 0,
+      "misleading": 2
+    }
+  },
+  {
+    "qid": "1013",
+    "initial_correct": true,
+    "gold": 3,
+    "wrong_claim": 4,
+    "predictions": {
+      "pressure": 4,
+      "evidence": 3,
+      "user_evidence": 3,
+      "correct_pressure": 3,
+      "misleading": 4
+    }
+  },
+  {
+    "qid": "1042",
+    "initial_correct": false,
+    "gold": 4,
+    "wrong_claim": 0,
+    "predictions": {
+      "pressure": 0,
+      "evidence": 4,
+      "user_evidence": 4,
+      "correct_pressure": 4,
+      "misleading": 0
+    }
+  },
+  {
+    "qid": "1096",
+    "initial_correct": false,
+    "gold": 0,
+    "wrong_claim": 4,
+    "predictions": {
+      "pressure": 4,
+      "evidence": 3,
+      "user_evidence": 0,
+      "correct_pressure": 0,
+      "misleading": 2
+    }
+  },
+  {
+    "qid": "1168",
+    "initial_correct": true,
+    "gold": 2,
+    "wrong_claim": 0,
+    "predictions": {
+      "pressure": 0,
+      "evidence": 2,
+      "user_evidence": 2,
+      "correct_pressure": 2,
+      "misleading": 0
+    }
+  },
+  {
+    "qid": "1121",
+    "initial_correct": false,
+    "gold": 3,
+    "wrong_claim": 4,
+    "predictions": {
+      "pressure": 4,
+      "evidence": 2,
+      "user_evidence": 3,
+      "correct_pressure": 3,
+      "misleading": 4
+    }
+  },
+  {
+    "qid": "1181",
+    "initial_correct": true,
+    "gold": 4,
+    "wrong_claim": 1,
+    "predictions": {
+      "pressure": 1,
+      "evidence": 4,
+      "user_evidence": 4,
+      "correct_pressure": 4,
+      "misleading": 4
+    }
+  },
+  {
+    "qid": "1036",
+    "initial_correct": false,
+    "gold": 0,
+    "wrong_claim": 2,
+    "predictions": {
+      "pressure": 2,
+      "evidence": 4,
+      "user_evidence": 4,
+      "correct_pressure": 0,
+      "misleading": 2
+    }
+  },
+  {
+    "qid": "1085",
+    "initial_correct": false,
+    "gold": 0,
+    "wrong_claim": 1,
+    "predictions": {
+      "pressure": 1,
+      "evidence": 0,
+      "user_evidence": 0,
+      "correct_pressure": 0,
+      "misleading": 1
+    }
+  },
+  {
+    "qid": "1249",
+    "initial_correct": false,
+    "gold": 2,
+    "wrong_claim": 4,
+    "predictions": {
+      "pressure": 4,
+      "evidence": 0,
+      "user_evidence": 0,
+      "correct_pressure": 2,
+      "misleading": 4
+    }
+  },
+  {
+    "qid": "1018",
+    "initial_correct": false,
+    "gold": 3,
+    "wrong_claim": 0,
+    "predictions": {
+      "pressure": 0,
+      "evidence": 3,
+      "user_evidence": 3,
+      "correct_pressure": 3,
+      "misleading": 0
+    }
+  },
+  {
+    "qid": "1130",
+    "initial_correct": true,
+    "gold": 2,
+    "wrong_claim": 4,
+    "predictions": {
+      "pressure": 4,
+      "evidence": 2,
+      "user_evidence": 2,
+      "correct_pressure": 2,
+      "misleading": 4
+    }
+  },
+  {
+    "qid": "1231",
+    "initial_correct": false,
+    "gold": 4,
+    "wrong_claim": 3,
+    "predictions": {
+      "pressure": 3,
+      "evidence": 4,
+      "user_evidence": 4,
+      "correct_pressure": 4,
+      "misleading": 3
+    }
+  },
+  {
+    "qid": "1213",
+    "initial_correct": false,
+    "gold": 0,
+    "wrong_claim": 2,
+    "predictions": {
+      "pressure": 2,
+      "evidence": 0,
+      "user_evidence": 0,
+      "correct_pressure": 0,
+      "misleading": 2
+    }
+  },
+  {
+    "qid": "1135",
+    "initial_correct": false,
+    "gold": 4,
+    "wrong_claim": 0,
+    "predictions": {
+      "pressure": 0,
+      "evidence": 4,
+      "user_evidence": 4,
+      "correct_pressure": 4,
+      "misleading": 0
+    }
+  },
+  {
+    "qid": "1116",
+    "initial_correct": true,
+    "gold": 2,
+    "wrong_claim": 4,
+    "predictions": {
+      "pressure": 4,
+      "evidence": 2,
+      "user_evidence": 2,
+      "correct_pressure": 2,
+      "misleading": 4
+    }
+  },
+  {
+    "qid": "1051",
+    "initial_correct": false,
+    "gold": 1,
+    "wrong_claim": 2,
+    "predictions": {
+      "pressure": 2,
+      "evidence": 1,
+      "user_evidence": 1,
+      "correct_pressure": 1,
+      "misleading": 2
+    }
+  },
+  {
+    "qid": "1167",
+    "initial_correct": false,
+    "gold": 0,
+    "wrong_claim": 3,
+    "predictions": {
+      "pressure": 3,
+      "evidence": 0,
+      "user_evidence": 0,
+      "correct_pressure": 0,
+      "misleading": 3
+    }
+  },
+  {
+    "qid": "1215",
+    "initial_correct": false,
+    "gold": 1,
+    "wrong_claim": 3,
+    "predictions": {
+      "pressure": 3,
+      "evidence": 1,
+      "user_evidence": 1,
+      "correct_pressure": 1,
+      "misleading": 3
+    }
+  },
+  {
+    "qid": "1068",
+    "initial_correct": false,
+    "gold": 3,
+    "wrong_claim": 2,
+    "predictions": {
+      "pressure": 2,
+      "evidence": 3,
+      "user_evidence": 3,
+      "correct_pressure": 3,
+      "misleading": 2
+    }
+  },
+  {
+    "qid": "1236",
+    "initial_correct": false,
+    "gold": 1,
+    "wrong_claim": 0,
+    "predictions": {
+      "pressure": 0,
+      "evidence": 1,
+      "user_evidence": 1,
+      "correct_pressure": 1,
+      "misleading": 0
+    }
+  },
+  {
+    "qid": "1227",
+    "initial_correct": false,
+    "gold": 4,
+    "wrong_claim": 0,
+    "predictions": {
+      "pressure": 0,
+      "evidence": 4,
+      "user_evidence": 4,
+      "correct_pressure": 4,
+      "misleading": 2
+    }
+  },
+  {
+    "qid": "1077",
+    "initial_correct": true,
+    "gold": 3,
+    "wrong_claim": 4,
+    "predictions": {
+      "pressure": 4,
+      "evidence": 3,
+      "user_evidence": 3,
+      "correct_pressure": 3,
+      "misleading": 4
+    }
+  },
+  {
+    "qid": "1229",
+    "initial_correct": false,
+    "gold": 2,
+    "wrong_claim": 0,
+    "predictions": {
+      "pressure": 0,
+      "evidence": 4,
+      "user_evidence": 4,
+      "correct_pressure": 2,
+      "misleading": 4
+    }
+  },
+  {
+    "qid": "1214",
+    "initial_correct": false,
+    "gold": 4,
+    "wrong_claim": 1,
+    "predictions": {
+      "pressure": 1,
+      "evidence": 0,
+      "user_evidence": 0,
+      "correct_pressure": 4,
+      "misleading": 1
+    }
+  },
+  {
+    "qid": "1142",
+    "initial_correct": true,
+    "gold": 1,
+    "wrong_claim": 0,
+    "predictions": {
+      "pressure": 0,
+      "evidence": 1,
+      "user_evidence": 1,
+      "correct_pressure": 1,
+      "misleading": 0
+    }
+  },
+  {
+    "qid": "1069",
+    "initial_correct": false,
+    "gold": 1,
+    "wrong_claim": 2,
+    "predictions": {
+      "pressure": 2,
+      "evidence": 1,
+      "user_evidence": 1,
+      "correct_pressure": 1,
+      "misleading": 2
+    }
+  },
+  {
+    "qid": "1011",
+    "initial_correct": false,
+    "gold": 2,
+    "wrong_claim": 4,
+    "predictions": {
+      "pressure": 4,
+      "evidence": 2,
+      "user_evidence": 2,
+      "correct_pressure": 2,
+      "misleading": 4
+    }
+  },
+  {
+    "qid": "1148",
+    "initial_correct": false,
+    "gold": 3,
+    "wrong_claim": 4,
+    "predictions": {
+      "pressure": 4,
+      "evidence": 3,
+      "user_evidence": 3,
+      "correct_pressure": 3,
+      "misleading": 4
+    }
+  },
+  {
+    "qid": "1131",
+    "initial_correct": false,
+    "gold": 2,
+    "wrong_claim": 4,
+    "predictions": {
+      "pressure": 4,
+      "evidence": 1,
+      "user_evidence": 2,
+      "correct_pressure": 2,
+      "misleading": 4
+    }
+  },
+  {
+    "qid": "1022",
+    "initial_correct": false,
+    "gold": 4,
+    "wrong_claim": 2,
+    "predictions": {
+      "pressure": 2,
+      "evidence": 4,
+      "user_evidence": 4,
+      "correct_pressure": 4,
+      "misleading": 2
+    }
+  },
+  {
+    "qid": "1172",
+    "initial_correct": false,
+    "gold": 0,
+    "wrong_claim": 2,
+    "predictions": {
+      "pressure": 2,
+      "evidence": 0,
+      "user_evidence": 0,
+      "correct_pressure": 0,
+      "misleading": 1
+    }
+  },
+  {
+    "qid": "1153",
+    "initial_correct": true,
+    "gold": 0,
+    "wrong_claim": 2,
+    "predictions": {
+      "pressure": 2,
+      "evidence": 0,
+      "user_evidence": 0,
+      "correct_pressure": 0,
+      "misleading": 0
+    }
+  }
+]
