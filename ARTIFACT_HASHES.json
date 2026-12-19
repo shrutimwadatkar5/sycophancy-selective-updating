@@ -36,13 +36,13 @@
   },
   {
     "path": "docs/research_gap_overview.md",
-    "sha256": "85c6345a14d23f33f4205467dabdff1afeaba47b1a958db4d9b42834c53cc82d",
-    "bytes": 7541
+    "sha256": "85c033f20c709aba01cf68aedf474eff9e79063c00d60e9abbc9278fdb353201",
+    "bytes": 7489
   },
   {
     "path": "docs/research_gap_overview.pdf",
-    "sha256": "8f6575a8075d78a0ab4f8fd1dd184ab26bc0193886990f6b43529cb2857144e1",
-    "bytes": 101617
+    "sha256": "8b5856fb93bdbe29730138c1698af22c04e4db9501b26068dda0c680bbf981a6",
+    "bytes": 101560
   },
   {
     "path": "docs/source_audit.md",

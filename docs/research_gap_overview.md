@@ -1,7 +1,5 @@
 # Selective updating: gaps and research plan
 
-Shruti Wadatkar, for discussion with Marc Kaufmann
-
 19 December 2026
 
 The research question is whether a language model can resist unsupported user pressure while remaining willing to correct itself when the user supplies valid evidence. I propose testing evidence validity and intervention selectivity together, with geometric steering as one candidate method. This is a focused overview of the papers discussed and one additional comparator; it does not establish that the proposed combination is novel across the full literature.
